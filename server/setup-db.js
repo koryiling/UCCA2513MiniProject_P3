@@ -1,10 +1,12 @@
 // Creates the tables and loads the chatbot and programme data:  npm run db:setup
-// Runs database/schema.sql, seed.sql, programmes.sql, application.sql and finance.sql using the settings in server/.env.
+// Runs database/schema.sql, seed.sql, programmes.sql, application.sql, finance.sql and studentlife.sql using the settings in server/.env,
+// and creates the administrator account for admin.html from ADMIN_USERNAME / ADMIN_PASSWORD.
 // The database and the utar_app user must already exist (see README.md).
 const fs = require("fs");
 const path = require("path");
 require("dotenv").config({ path: path.join(__dirname, ".env"), quiet: true });
 const mysql = require("mysql2/promise");
+const { hashPassword } = require("./auth");
 
 async function main() {
   const conn = await mysql.createConnection({
@@ -17,7 +19,8 @@ async function main() {
     multipleStatements: true,
   });
 
-  for (const file of ["schema.sql", "seed.sql", "programmes.sql", "application.sql", "finance.sql"]) {
+  // studentlife.sql must run after seed.sql: it adds its own chatbot intents (ids 101-108) to the tables seed.sql reloads
+  for (const file of ["schema.sql", "seed.sql", "programmes.sql", "application.sql", "finance.sql", "studentlife.sql"]) {
     const sql = fs.readFileSync(path.join(__dirname, "..", "database", file), "utf8");
     await conn.query(sql);
     console.log(`Ran database/${file}`);
@@ -30,6 +33,15 @@ async function main() {
   if (!cols.length) {
     await conn.query("ALTER TABLE chat_logs ADD COLUMN source ENUM('ai', 'rules') NOT NULL DEFAULT 'rules' AFTER intent_code");
     console.log("Added chat_logs.source column");
+  }
+  // Upgrade older databases: 👍/👎 feedback on chatbot answers was added later
+  const [fb] = await conn.query(
+    "SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'chat_logs' AND COLUMN_NAME = 'feedback'"
+  );
+  if (!fb.length) {
+    await conn.query("ALTER TABLE chat_logs ADD COLUMN feedback TINYINT NULL AFTER source, " +
+      "ADD COLUMN feedback_reason ENUM('wrong', 'not_asked', 'missing') NULL AFTER feedback");
+    console.log("Added chat_logs.feedback columns");
   }
 
   const [[counts]] = await conn.query(
@@ -52,6 +64,25 @@ async function main() {
             (SELECT COUNT(*) FROM scholarships) AS scholarships`
   );
   console.log(`Fees and scholarships loaded: ${finance.fees} programme fees, ${finance.tiers} scholarship tiers, ${finance.scholarships} other scholarships`);
+  const [[life]] = await conn.query(
+    `SELECT (SELECT COUNT(*) FROM sl_facilities) AS facilities, (SELECT COUNT(*) FROM sl_clubs) AS clubs,
+            (SELECT COUNT(*) FROM sl_events) AS events, (SELECT COUNT(*) FROM sl_faqs) AS faqs,
+            (SELECT COUNT(*) FROM sl_quiz_questions) AS questions, (SELECT COUNT(*) FROM sl_interest_synonyms) AS synonyms`);
+  console.log(`Student life loaded: ${life.facilities} facilities and hostels, ${life.clubs} clubs, ${life.events} events, ${life.faqs} FAQs, ${life.questions} quiz questions, ${life.synonyms} interest words`);
+
+  // Administrator account for admin.html (separate from student accounts). Set in server/.env; run db:setup again to change the password.
+  const adminName = (process.env.ADMIN_USERNAME || "").trim();
+  const adminPassword = process.env.ADMIN_PASSWORD || "";
+  if (adminName && adminPassword.length >= 8) {
+    await conn.query(
+      "INSERT INTO admins (username, password_hash) VALUES (?, ?) ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash)",
+      [adminName, hashPassword(adminPassword)]);
+    await conn.query("DELETE FROM admin_sessions");
+    console.log(`Administrator account ready: ${adminName} (log in at /admin.html)`);
+  } else {
+    const [[{ n }]] = await conn.query("SELECT COUNT(*) AS n FROM admins");
+    console.log(n ? `Administrator accounts kept (${n}).` : "No administrator account yet: set ADMIN_USERNAME and ADMIN_PASSWORD (at least 8 characters) in server/.env, then run npm run db:setup again.");
+  }
   await conn.end();
 }
 

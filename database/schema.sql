@@ -54,6 +54,8 @@ CREATE TABLE IF NOT EXISTS chat_logs (
   user_message  VARCHAR(500) NOT NULL,
   intent_code   VARCHAR(50)  NOT NULL,
   source        ENUM('ai', 'rules') NOT NULL DEFAULT 'rules',
+  feedback      TINYINT NULL,                                            -- 1 = 👍, -1 = 👎, NULL = not rated
+  feedback_reason ENUM('wrong', 'not_asked', 'missing') NULL,            -- why 👎: wrong answer / not what I asked / missing information
   created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 

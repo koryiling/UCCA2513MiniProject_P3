@@ -93,5 +93,5 @@ Source: https://admission.utar.edu.my/Contact-Us.php (checked 12 November 2026).
 - Application steps, intakes and documents: application.html
 - Tuition fees: fees.html
 - Scholarships: scholarship.html
-- Campus, faculties and facilities: student-life.html
+- Campus (Kampar) virtual tour, facilities, hostels, clubs, events, safety and international student support: student-life.html
 - Frequently asked questions: faq.html

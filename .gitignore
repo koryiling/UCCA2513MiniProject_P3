@@ -6,3 +6,6 @@ dist/
 
 # Test results (made by npm test)
 test/results/
+
+# Copies of the Student Life tables made before a reload (npm run db:life)
+database/backups/

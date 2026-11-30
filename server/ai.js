@@ -45,9 +45,10 @@ const INTENT_PAGES = {
 // by the files in knowledge/ (update knowledge/ when these pages change).
 const NO_INFO_PAGES = ["login.html", "signup.html", "index.html", "admission.html", "application.html", "faq.html",
   "explainer.html", "eligibility.html", "pathway.html", "checklist.html", "tracker.html", "dates.html",
-  "fees.html", "scholarship.html"];
+  "fees.html", "scholarship.html", "student-life.html", "admin.html"];
 // (the tool pages are filled in by JavaScript; they are described in knowledge/website-guide.md.
-//  Fee and scholarship figures come from the database through server/finance.js instead.)
+//  Fee and scholarship figures come from the database through server/finance.js, and campus facility, hostel, club,
+//  event and FAQ facts through server/studentlife.js, instead.)
 
 // The text of the chosen website pages, so the AI knows what they say (fees, scholarships,
 // student life, ...). Teammates' updates to these pages are picked up automatically.
@@ -104,7 +105,13 @@ async function callProvider(p, messages) {
   const text = data.choices?.[0]?.message?.content;
   if (typeof text !== "string" || !text.trim()) throw new Error("empty answer");
   // Some models repeat the language rule at the end (e.g. "[Language: Chinese]"); remove it.
-  return text.replace(/\n+\s*\[?(reply )?language:?[^\n]*\]?\s*$/i, "").trim();
+  return plainText(text.replace(/\n+\s*\[?(reply )?language:?[^\n]*\]?\s*$/i, "").trim());
+}
+
+// Some models write typographic characters: non-breaking hyphens ("05‑465", "student‑life") and narrow or non-breaking
+// spaces ("80 %"). They look the same but break copying, searching, phone links and page links, so plain ones are used.
+function plainText(text) {
+  return text.replace(/[‐‑‒–−]/g, "-").replace(/[     ]/g, " ").replace(/[​⁠]/g, "");
 }
 
 // history: earlier turns [{ role: "user" | "assistant", content: "..." }], already validated.
@@ -153,4 +160,4 @@ function toSafeHtml(text) {
     .replace(/\n/g, "<br>");
 }
 
-module.exports = { isConfigured, describe, ask, toSafeHtml };
+module.exports = { isConfigured, describe, ask, toSafeHtml, plainText };

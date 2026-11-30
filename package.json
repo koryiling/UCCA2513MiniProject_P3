@@ -1,24 +1,26 @@
 {
-  "name": "ucca2513-mini-project",
-  "version": "1.0.0",
-  "private": true,
-  "description": "UTAR admission website prototype (UCCA2513 Mini Project)",
-  "scripts": {
-    "start": "node server/server.js",
-    "db:setup": "node server/setup-db.js",
-    "test": "node test/run-eligibility-tests.js",
-    "dev": "vite --open",
-    "preview": "vite preview",
-    "test": "node --test test/finance.test.js && node test/run-eligibility-tests.js",
-    "test:finance": "node --test test/finance.test.js",
-    "test:eligibility": "node test/run-eligibility-tests.js"
-  },
-  "devDependencies": {
-    "vite": "^7.0.0"
-  },
-  "dependencies": {
-    "dotenv": "^18.0.9",
-    "express": "^5.3.0",
-    "mysql2": "^3.24.6"
-  }
+    "name":  "ucca2513-mini-project",
+    "version":  "1.0.0",
+    "private":  true,
+    "description":  "UTAR admission website prototype (UCCA2513 Mini Project)",
+    "scripts":  {
+                    "start":  "node server/server.js",
+                    "db:setup":  "node server/setup-db.js",
+                    "db:life":  "node server/reload-studentlife.js",
+                    "dev":  "vite --open",
+                    "preview":  "vite preview",
+                    "test":  "node --test test/finance.test.js test/studentlife.test.js && node test/run-eligibility-tests.js",
+                    "test:finance":  "node --test test/finance.test.js",
+                    "test:studentlife":  "node --test test/studentlife.test.js",
+                    "test:eligibility":  "node test/run-eligibility-tests.js",
+                    "eval":  "node eval/run-eval.js"
+                },
+    "devDependencies":  {
+                            "vite":  "^7.0.0"
+                        },
+    "dependencies":  {
+                         "dotenv":  "^18.0.9",
+                         "express":  "^5.3.0",
+                         "mysql2":  "^3.24.6"
+                     }
 }
