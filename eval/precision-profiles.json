@@ -1,0 +1,21 @@
+{
+  "_about": "Precision@3 for the Jaccard club recommendations (report Table 8, Objective 3). Each profile is what a student might type; 'relevant' lists the Kampar clubs a reasonable adviser would suggest for it. These labels were written by the module author: replace them with the clubs UAT participants say are relevant to them, so the figure is not judged by the system's own author.",
+  "campus": "Kampar",
+  "profiles": [
+    { "id": "P01", "text": "I like photography, film and media", "relevant": ["CLB-101", "CLB-102", "CLB-135", "CLB-132"] },
+    { "id": "P02", "text": "I love badminton and sports tournaments", "relevant": ["CLB-103", "CLB-144", "CLB-146", "CLB-147"] },
+    { "id": "P03", "text": "I enjoy martial arts and self defence", "relevant": ["CLB-104", "CLB-105", "CLB-106", "CLB-149", "CLB-150", "CLB-151"] },
+    { "id": "P04", "text": "I like music, singing and performing on stage", "relevant": ["CLB-138", "CLB-139", "CLB-136", "CLB-137", "CLB-148"] },
+    { "id": "P05", "text": "I like volunteering and community service", "relevant": ["CLB-141", "CLB-142", "CLB-128", "CLB-134", "CLB-140"] },
+    { "id": "P06", "text": "I like board games, chess and strategy", "relevant": ["CLB-143", "CLB-125", "CLB-120"] },
+    { "id": "P07", "text": "I like esports and online games", "relevant": ["CLB-120", "CLB-143"] },
+    { "id": "P08", "text": "I like cooking, food and different cultures", "relevant": ["CLB-112", "CLB-126", "CLB-111", "CLB-107", "CLB-124", "CLB-129", "CLB-122"] },
+    { "id": "P09", "text": "I like hiking, travelling and the outdoors", "relevant": ["CLB-145", "CLB-146", "CLB-128", "CLB-134"] },
+    { "id": "P10", "text": "I like dancing and fitness", "relevant": ["CLB-136", "CLB-130", "CLB-103"] },
+    { "id": "P11", "text": "I like drama, acting and films", "relevant": ["CLB-137", "CLB-102", "CLB-101"] },
+    { "id": "P12", "text": "I want to make international friends and learn new cultures", "relevant": ["CLB-107", "CLB-124", "CLB-129", "CLB-111", "CLB-122"] },
+    { "id": "P13", "text": "I like yoga and keeping fit", "relevant": ["CLB-130", "CLB-103", "CLB-146", "CLB-147"] },
+    { "id": "P14", "text": "I like art, drawing and crafts", "relevant": ["CLB-135", "CLB-132", "CLB-101"] },
+    { "id": "P15", "text": "I like public speaking and leadership", "relevant": ["CLB-137", "CLB-131", "CLB-115"] }
+  ]
+}

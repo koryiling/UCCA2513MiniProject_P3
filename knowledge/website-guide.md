@@ -8,7 +8,7 @@ This website (UTAR Admission Assistant) has these pages. Link to them by file na
 - Application (application.html): the 6 application steps, upcoming intakes, documents to prepare, and the application tools. Students must log in (or sign up) to open this page.
 - Tuition Fees (fees.html): table of the estimated total fees of all 76 Bachelor's degree programmes (Malaysian and international). Cost estimates are done in this chat.
 - Scholarship Information (scholarship.html): the UTAR Scholarship for Top Achievers tiers, other UTAR scholarships and financial aid, and how to apply. Scholarship checks are done in this chat.
-- Student Life (student-life.html): campus (Kampar and Sungai Long), faculty and facilities. Sections: student-life.html#campus, student-life.html#faculty, student-life.html#facilities.
+- Student Life (student-life.html): UTAR Kampar and Sungai Long campuses (a campus choice at the top filters the page). Sections: virtual tour and photos (student-life.html#campus), facilities and hostel filter (student-life.html#facilities), student clubs and events (student-life.html#clubs), international student support (student-life.html#international), accommodation, safety and student services FAQs (student-life.html#faqs) and the interest quiz for club recommendations (student-life.html#recommend). The chatbot reads these answers from the database.
 - FAQ (faq.html): short answers to common questions.
 - Login (login.html) and Sign Up (signup.html): needed only for the Application section.
 

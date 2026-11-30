@@ -1,0 +1,2336 @@
+{
+  "when": "2026-11-26 10:02",
+  "cases": [
+    {
+      "id": "T01",
+      "innovation": 1,
+      "message": "Can I see a virtual tour of the campus?",
+      "contains": [
+        "utar-kampar-campus",
+        "utar-sungai-long-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 35.66409999999999,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T02",
+      "innovation": 1,
+      "message": "Show me the Kampar campus virtual tour",
+      "contains": [
+        "utar-kampar-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 27.723000000000013,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T03",
+      "innovation": 1,
+      "message": "Is there a 360 tour of Sungai Long campus?",
+      "contains": [
+        "utar-sungai-long-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 22.996399999999994,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T04",
+      "innovation": 1,
+      "message": "What does the campus look like?",
+      "contains": [
+        "virtual-tour"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 24.271599999999978,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T05",
+      "innovation": 1,
+      "message": "Do you have photos of the library at Kampar?",
+      "contains": [
+        "Reading Corner"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 21.505899999999997,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-001\">UTAR Library, Kampar Campus (Reading Corner)</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Reading Corner study area (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T06",
+      "innovation": 1,
+      "message": "Show me photos of the gym at Kampar",
+      "contains": [
+        "Gym"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 19.562299999999993,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-003\">UTAR Kampar Gym &amp; Sports Complex</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Gym &amp; Sports Complex (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T07",
+      "innovation": 1,
+      "message": "Can I see photos of the networking lab?",
+      "contains": [
+        "Networking lab workstation area"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 20.259500000000003,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-002\">FICT Cisco Networking Academy Laboratory (N010 A/B)</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Networking lab workstation area (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T08",
+      "innovation": 1,
+      "message": "photos of the hostel rooms",
+      "contains": [
+        "Furnished room|Single room"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 20.095600000000047,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-005\">Particular Danish House @ Kampar (off-campus)</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Single room (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T09",
+      "innovation": 1,
+      "message": "campus tour please",
+      "contains": [
+        "virtual-tour"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 22.46799999999996,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T10",
+      "innovation": 1,
+      "message": "I live overseas, can I view the campus online?",
+      "contains": [
+        "virtual-tour"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 72.168,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-122\">Good View Residence - DSA listing</a></b> – This facility has no tour of its own, so this is the general campus tour.\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T11",
+      "innovation": 1,
+      "message": "lawatan maya kampus Kampar",
+      "contains": [
+        "utar-kampar-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 17.773599999999988,
+      "reply": "Terokai kampus dalam talian. Gambar kampus dan lawatan maya ada di bawah.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nBuka lawatan maya 360°\nDewan Tun Dr. Ling Liong Sik, dewan besar Kampus Kampar\nDewan besar dilihat dari seberang tasik kampus, dengan bukit Kampar di belakang\nDewan besar bercahaya pada waktu malam, seperti semasa konvokesyen\nBangunan Fakulti Sastera dan Sains Sosial (FAS) dan Institut Pengajian Cina (ICS)"
+    },
+    {
+      "id": "T12",
+      "innovation": 1,
+      "message": "校园虚拟导览",
+      "contains": [
+        "virtual-tour"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 19.832700000000045,
+      "reply": "在线认识校区. 校园照片和虚拟导览见下方。\nUTAR Kampar Campus virtual tour\n金宝\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\n打开 360° 虚拟导览\n敦林良实礼堂：金宝校区大礼堂\n隔着校园湖远眺大礼堂，背后是金宝山峦\n大礼堂夜间亮灯（毕业典礼期间）\n文学与社会科学院（FAS）及中华研究院（ICS）大楼\nUTAR Sungai Long Campus virtual tour\n双溪龙\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\n打开 360° 虚拟导览\n双溪龙校区 A 座正门\n双溪龙校区 B 座"
+    },
+    {
+      "id": "T13",
+      "innovation": 1,
+      "message": "我想在网上参观金宝校园",
+      "contains": [
+        "utar-kampar-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 17.17420000000004,
+      "reply": "在线认识校区. 校园照片和虚拟导览见下方。\nUTAR Kampar Campus virtual tour\n金宝\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\n打开 360° 虚拟导览\n敦林良实礼堂：金宝校区大礼堂\n隔着校园湖远眺大礼堂，背后是金宝山峦\n大礼堂夜间亮灯（毕业典礼期间）\n文学与社会科学院（FAS）及中华研究院（ICS）大楼"
+    },
+    {
+      "id": "T14",
+      "innovation": 1,
+      "message": "Show me photos of the Sungai Long library",
+      "contains": [
+        "Mary Kuok Pick Hoo",
+        "utar-sungai-long-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 18.149200000000064,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-101\">Mary Kuok Pick Hoo Library, Sungai Long Campus</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Reading Corner, KB Block level 3A (photo to be added)\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T15",
+      "innovation": 1,
+      "message": "Does the Cisco lab have its own virtual tour?",
+      "contains": [
+        "no tour of its own"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 19.865300000000047,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-002\">FICT Cisco Networking Academy Laboratory (N010 A/B)</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Networking lab workstation area (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T16",
+      "innovation": 1,
+      "message": "tunjuk kampus Sungai Long",
+      "contains": [
+        "utar-sungai-long-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 17.658000000000015,
+      "reply": "Terokai kampus dalam talian. Gambar kampus dan lawatan maya ada di bawah.\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nBuka lawatan maya 360°\nBlok A, pintu masuk utama Kampus Sungai Long\nBlok B Kampus Sungai Long"
+    },
+    {
+      "id": "T17",
+      "innovation": 1,
+      "message": "campus photo of the sports complex at Kampar",
+      "contains": [
+        "Gym & Sports Complex|Gym &amp; Sports Complex"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 16.668600000000083,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-003\">UTAR Kampar Gym &amp; Sports Complex</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Gym &amp; Sports Complex (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "T18",
+      "innovation": 1,
+      "message": "I want to see the campus at Sungai Long",
+      "contains": [
+        "utar-sungai-long-campus"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 17.31740000000002,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T19",
+      "innovation": 1,
+      "message": "show me the campus in 360",
+      "contains": [
+        "virtual-tour"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 21.419000000000096,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building\nUTAR Sungai Long Campus virtual tour\nSungai Long\nhttps://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/\nOpen the 360° virtual tour\nBlock A, the main entrance of Sungai Long Campus\nBlock B of Sungai Long Campus"
+    },
+    {
+      "id": "T20",
+      "innovation": 1,
+      "message": "facility photo of Westlake Villa",
+      "contains": [
+        "Westlake Villa @ Kampar",
+        "Furnished room"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_tour",
+      "source": "rules",
+      "ms": 19.816299999999956,
+      "reply": "Explore the campus online. Campus photos and the virtual tour are below.<br><b><a class=\"chat-jump\" href=\"student-life.html#fac-FAC-004\">Westlake Villa @ Kampar (off-campus)</a></b> – This facility has no tour of its own, so this is the general campus tour.<br>Photos: Furnished room (photo to be added)\nUTAR Kampar Campus virtual tour\nKampar\nhttps://about.utar.edu.my/virtual-tour/utar-kampar-campus/\nOpen the 360° virtual tour\nDewan Tun Dr. Ling Liong Sik, the grand hall of Kampar Campus\nThe grand hall seen across the campus lake, with the Kampar hills behind\nThe grand hall lit up at night, as it is for convocation\nFaculty of Arts and Social Science (FAS) and Institute of Chinese Studies (ICS) building"
+    },
+    {
+      "id": "F01",
+      "innovation": 2,
+      "message": "single room hostel below RM400",
+      "contains": [
+        "Particular Danish House",
+        "RM310"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 67.33179999999993,
+      "reply": "1 hostel(s) match:<br>Prices as at 15 Aug 2025 and subject to change.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nParticular Danish House @ Kampar (off-campus)\nKampar · Hostel\nSingle RM310–495 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-005\nMore on the Student Life page"
+    },
+    {
+      "id": "F02",
+      "innovation": 2,
+      "message": "hostel below RM200 near Kampar",
+      "contains": [
+        "WeStay Coliving",
+        "RM170 - RM340/pax"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 48.05079999999998,
+      "reply": "4 hostel(s) match:<br> DSA-listed hostels are matched by their lowest per-person rent; the DSA does not say whether it is per month, so check with the landlord.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWeStay Coliving - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nMore on the Student Life page\nDanish House (Westlake Homes) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM185 - RM380/pax\nTransport: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nMore on the Student Life page\nCondominium Timur Perdana - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM350/pax\n3 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-014\nMore on the Student Life page\nJHostel Management (Westlake) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nMore on the Student Life page"
+    },
+    {
+      "id": "F03",
+      "innovation": 2,
+      "message": "hostel within 2 km of Kampar campus",
+      "contains": [
+        "WeStay Coliving",
+        "1.6 km"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 35.78090000000009,
+      "reply": "7 hostel(s) match: (showing the first 6; see the Facilities & Hostels section for all)<br>Prices as at 15 Aug 2025 and subject to change.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWeStay Coliving - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nMore on the Student Life page\nDanish House (Westlake Homes) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM185 - RM380/pax\nTransport: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nMore on the Student Life page\nJHostel Management (Westlake) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nMore on the Student Life page\nParticular Danish House @ Kampar (off-campus)\nKampar · Hostel\nSingle RM310–495 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-005\nMore on the Student Life page\nWestlake Villas Condominium - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM350 - RM425/pax\nTransport: Shuttle (listed by the DSA)\n1.7 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-012\nMore on the Student Life page\nWestlake Villa @ Kampar (off-campus)\nKampar · Hostel\nSingle RM550–650 per month; Double RM750–900 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-004\nMore on the Student Life page"
+    },
+    {
+      "id": "F04",
+      "innovation": 2,
+      "message": "double room hostel at Kampar",
+      "contains": [
+        "Double RM750"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 29.480999999999995,
+      "reply": "1 hostel(s) match:<br>Prices as at 15 Aug 2025 and subject to change.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWestlake Villa @ Kampar (off-campus)\nKampar · Hostel\nSingle RM550–650 per month; Double RM750–900 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-004\nMore on the Student Life page"
+    },
+    {
+      "id": "F05",
+      "innovation": 2,
+      "history": [
+        "I'm looking for a hostel near Kampar"
+      ],
+      "message": "below RM300",
+      "contains": [
+        "MH Unilodge",
+        "9 hostel(s) match"
+      ],
+      "_note": "Corrected on 26 Nov 2026: the first version expected Meadow Park, but the answer lists only the 6 cheapest of the 9 hostels listed at RM300 or less per person (Meadow Park is 9th); the case now checks that all 9 are counted.",
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 50.00040000000001,
+      "reply": "9 hostel(s) match: (showing the first 6; see the Facilities & Hostels section for all)<br> DSA-listed hostels are matched by their lowest per-person rent; the DSA does not say whether it is per month, so check with the landlord.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWeStay Coliving - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nMore on the Student Life page\nDanish House (Westlake Homes) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM185 - RM380/pax\nTransport: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nMore on the Student Life page\nCondominium Timur Perdana - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM350/pax\n3 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-014\nMore on the Student Life page\nJHostel Management (Westlake) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nMore on the Student Life page\nMH Unilodge Hostel - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM220 - RM460/pax\nTransport: Shuttle (listed by the DSA)\n2.7 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-011\nMore on the Student Life page\nAntz Village - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM228 - RM338/pax\n3.9 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-015\nMore on the Student Life page"
+    },
+    {
+      "id": "F06",
+      "innovation": 2,
+      "history": [
+        "single room hostel at Kampar"
+      ],
+      "message": "under RM500",
+      "contains": [
+        "Particular Danish House"
+      ],
+      "notContains": [
+        "Meadow Park"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 31.171799999999962,
+      "reply": "1 hostel(s) match:<br>Prices as at 15 Aug 2025 and subject to change.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nParticular Danish House @ Kampar (off-campus)\nKampar · Hostel\nSingle RM310–495 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-005\nMore on the Student Life page"
+    },
+    {
+      "id": "F07",
+      "innovation": 2,
+      "message": "How far is Meadow Park hostel from campus?",
+      "contains": [
+        "Meadow Park",
+        "4 km"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 23.814599999999928,
+      "reply": "34 hostel(s) match: (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nMeadow Park - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM300 - RM350/pax\n4 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-010\nMore on the Student Life page\nEvergreen Park Acorn & Hazel Condo - DSA listing\nSungai Long · Hostel\nRoom rental (DSA listing; room type and period not stated): Room rental: RM350-RM500\n1.1 km\nDSA Sungai Long, tel. 03-9086 0288 ext. 820, 830, 818, 829\nstudent-life.html#fac-FAC-108\nMore on the Student Life page\nEvergreen Park Cypress Condo - DSA listing\nSungai Long · Hostel\nRoom rental (DSA listing; room type and period not stated): Room rental: RM350-RM500\n0.7 km\nDSA Sungai Long, tel. 03-9086 0288 ext. 820, 830, 818, 829\nstudent-life.html#fac-FAC-106\nMore on the Student Life page\nEvergreen Park Scotpine Condo - DSA listing\nSungai Long · Hostel\nRoom rental (DSA listing; room type and period not stated): Room rental: RM350-RM500\n0.7 km\nDSA Sungai Long, tel. 03-9086 0288 ext. 820, 830, 818, 829\nstudent-life.html#fac-FAC-107\nMore on the Student Life page\nGarden Park Condo - DSA listing\nSungai Long · Hostel\nRoom rental (DSA listing; room type and period not stated): Room rental: RM350-RM500\n3.5 km\nDSA Sungai Long, tel. 03-9086 0288 ext. 820, 830, 818, 829\nstudent-life.html#fac-FAC-113\nMore on the Student Life page\nGreen Acre Park Condo - DSA listing\nSungai Long · Hostel\nRoom rental (DSA listing; room type and period not stated): Room rental: RM350-RM600\n1.8 km\nDSA Sungai Long, tel. 03-9086 0288 ext. 820, 830, 818, 829\nstudent-life.html#fac-FAC-112\nMore on the Student Life page"
+    },
+    {
+      "id": "F08",
+      "innovation": 2,
+      "message": "Is there a gym at Kampar?",
+      "contains": [
+        "Gymnasium and Aerobic Dancing Room",
+        "9.00 am-7.15 pm"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 13.779800000000023,
+      "reply": "10 facility(ies): (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nUTAR Kampar Gym & Sports Complex\nKampar · Sports\nSports: Badminton, Basketball, Volleyball, Table Tennis, Gymnasium; Booking required\nSports & Recreation office, Gym Room C108, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-003\nMore on the Student Life page\nBasketball Courts 1 and 2 (Sports Complex)\nKampar · Sports\nHours: Mon-Fri 9.00 am-11.30 pm; Sat, Sun & public holidays closed\nSports: Basketball; Booking required\nSports & Recreation Unit, Gym Room C108, Student Pavilion I, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-033\nMore on the Student Life page\nFootball Field (Sports Complex)\nKampar · Sports\nHours: Mon-Fri 9.00 am-11.30 pm; Sat, Sun & public holidays closed\nSports: Football; Booking required\nSports & Recreation Unit, Gym Room C108, Student Pavilion I, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-031\nMore on the Student Life page\nFutsal Court (Sports Complex)\nKampar · Sports\nHours: Mon-Fri 9.00 am-11.30 pm; Sat, Sun & public holidays closed\nSports: Futsal; Booking required\nSports & Recreation Unit, Gym Room C108, Student Pavilion I, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-032\nMore on the Student Life page\nGymnasium and Aerobic Dancing Room (Student Pavilion I)\nKampar · Sports\nHours: Mon-Fri 9.00 am-7.15 pm (2-hour sessions); Sat, Sun and public holidays closed\nSports: Gymnasium, Aerobic/dancing room; Booking required\nSports & Recreation Unit, Gym Room C108, Student Pavilion I, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-008\nMore on the Student Life page\nIndoor Badminton and Tennis Courts (Dewan Tun Dr Ling Liong Sik)\nKampar · Sports\nHours: Mon-Fri 9.00 am-11.30 pm; Sat, Sun & public holidays closed\nSports: Badminton, Tennis (indoor); Booking required\nSports & Recreation Unit, Gym Room C108, Student Pavilion I, tel. 05-468 8888 ext. 2281\nstudent-life.html#fac-FAC-037\nMore on the Student Life page"
+    },
+    {
+      "id": "F09",
+      "innovation": 2,
+      "message": "library opening hours at Kampar",
+      "contains": [
+        "Main Library",
+        "8 am-9 pm"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 12.303699999999935,
+      "reply": "2 facility(ies):<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nMain Library, Kampar Campus\nKampar · Library\nHours: Mon-Fri 8 am-9 pm; Sat-Sun 9 am-5 pm; public holidays closed\nseat count not published\nDigital resources available\nstudent-life.html#fac-FAC-007\nMore on the Student Life page\nUTAR Library, Kampar Campus (Reading Corner)\nKampar · Library\nHours: Reading Corner: daily 8 am-11 pm, including public holidays\nSeats: 269\nDigital resources available\nstudent-life.html#fac-FAC-001\nMore on the Student Life page"
+    },
+    {
+      "id": "F10",
+      "innovation": 2,
+      "message": "How many seats are in the Kampar Reading Corner?",
+      "contains": [
+        "269"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 13.361999999999853,
+      "reply": "2 facility(ies):<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nUTAR Library, Kampar Campus (Reading Corner)\nKampar · Library\nHours: Reading Corner: daily 8 am-11 pm, including public holidays\nSeats: 269\nDigital resources available\nstudent-life.html#fac-FAC-001\nMore on the Student Life page\nMain Library, Kampar Campus\nKampar · Library\nHours: Mon-Fri 8 am-9 pm; Sat-Sun 9 am-5 pm; public holidays closed\nseat count not published\nDigital resources available\nstudent-life.html#fac-FAC-007\nMore on the Student Life page"
+    },
+    {
+      "id": "F11",
+      "innovation": 2,
+      "message": "What equipment is in the Cisco networking lab?",
+      "contains": [
+        "Cisco Packet Tracer",
+        "Wireshark"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 18.867700000000013,
+      "reply": "59 facility(ies): (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nFICT Cisco Networking Academy Laboratory (N010 A/B)\nKampar · Laboratory\nCisco Networking Academy Laboratory; Equipment: 44 PCs (22 per room), Windows 11 Professional 64 bit, Ethernet hub, Cisco 1841 router, Catalyst 2960 switch, Lenovo ThinkCentre M720, Cisco Packet Tracer 6.2 and 8.2.1, GNS3, Wireshark 4.4.6, Microsoft SQL Server 2019, Mendix\nFICT, Block N, rooms N010 A and N010 B\nstudent-life.html#fac-FAC-002\nMore on the Student Life page\nHuawei Networking Laboratory (N108)\nKampar · Laboratory\nHuawei Networking Laboratory; Equipment: 44 PCs (40 student + 2 instructor + 2 spare), Windows 11 Professional 64 bit, Huawei AR2200 series router, Huawei S5700 series switches, Huawei S3700 series switches, Huawei Eudemon 200E-X firewall, Cisco Packet Tracer, GNS3, Wireshark, Microsoft Visual Studio 2019 and 2022, Postman, MySQL, MongoDB\nFICT, Block N, room N108\nstudent-life.html#fac-FAC-025\nMore on the Student Life page\nCommunications & Networking Laboratory (MDT Innovations IoT Laboratory) (KB601)\nSungai Long · Laboratory\nEngineering laboratory (LKC FES)\nLKC FES, Building KB, room KB601\nstudent-life.html#fac-FAC-136\nMore on the Student Life page\nAdvanced Characterisation Laboratory (KB732)\nSungai Long · Laboratory\nEngineering laboratory (LKC FES)\nLKC FES, Building KB, room KB732\nstudent-life.html#fac-FAC-153\nMore on the Student Life page\nAlibaba Cloud Academy Skills Center (N008A)\nKampar · Laboratory\nAlibaba Cloud Academy Skills Center; Equipment: 22 PCs (21 student + 1 instructor), Microsoft Windows 11 Professional 64 bit, ViewSonic projector, Wireless dual-band ceiling access point, Cisco Packet Tracer 6.2 Student, Visual Studio Code, Microsoft SQL Server 2019, Oracle 21c, Docker Desktop, Unity, Kali Linux (VirtualBox image)\nFICT, Block N, room N008A\nstudent-life.html#fac-FAC-020\nMore on the Student Life page\nAnalogue Electronics Lab\nKampar · Laboratory\nElectronic Engineering laboratory (FEGT)\nFEGT Department of Electronic Engineering, Kampar\nstudent-life.html#fac-FAC-046\nMore on the Student Life page"
+    },
+    {
+      "id": "F12",
+      "innovation": 2,
+      "message": "sports facilities at Sungai Long",
+      "contains": [
+        "Sungai Long Campus Gymnasium"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 12.869599999999991,
+      "reply": "2 facility(ies):<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nPartner and external sports facilities (Sungai Long)\nSungai Long · Sports\nSports: Futsal, Volleyball and other sports (venues change)\nDSA Sungai Long, tel. 03-9086 0288\nstudent-life.html#fac-FAC-103\nMore on the Student Life page\nSungai Long Campus Gymnasium (KB Block)\nSungai Long · Sports\nHours: Mon-Thu 10 am-8 pm; Fri 10 am-6 pm; ladies' session Wed 4 pm-8 pm\nSports: Gymnasium\nDSA Sports and Recreational Unit, Sungai Long\nstudent-life.html#fac-FAC-102\nMore on the Student Life page"
+    },
+    {
+      "id": "F13",
+      "innovation": 2,
+      "message": "cheapest hostel near Kampar",
+      "contains": [
+        "WeStay Coliving"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 34.591899999999896,
+      "reply": "14 hostel(s) match: (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWeStay Coliving - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nMore on the Student Life page\nDanish House (Westlake Homes) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM185 - RM380/pax\nTransport: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nMore on the Student Life page\nCondominium Timur Perdana - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM350/pax\n3 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-014\nMore on the Student Life page\nJHostel Management (Westlake) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nMore on the Student Life page\nMH Unilodge Hostel - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM220 - RM460/pax\nTransport: Shuttle (listed by the DSA)\n2.7 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-011\nMore on the Student Life page\nAntz Village - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM228 - RM338/pax\n3.9 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-015\nMore on the Student Life page"
+    },
+    {
+      "id": "F14",
+      "innovation": 2,
+      "message": "bilik bujang bawah RM400 di Kampar",
+      "contains": [
+        "Particular Danish House"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 28.935100000000148,
+      "reply": "1 hostel(s) match:<br>Prices as at 15 Aug 2025 and subject to change.<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nParticular Danish House @ Kampar (off-campus)\nKampar · Hostel\nSingle RM310–495 per month\nTransport: Shuttle bus/van to UTAR\ndistance to campus not published\nstudent-life.html#fac-FAC-005\nMore on the Student Life page"
+    },
+    {
+      "id": "F15",
+      "innovation": 2,
+      "message": "金宝单人房 400 令吉以下",
+      "contains": [
+        "Particular Danish House"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 29.1262999999999,
+      "reply": "找到 1 间符合条件的宿舍：<br>价格为 2025 年 8 月 15 日的资料，可能会更改。<br>更多照片请到学生生活页面的 <a href=\"student-life.html#facilities\">Facilities</a> 部分查看。\nParticular Danish House @ Kampar (off-campus)\n金宝 · 宿舍\n单人房 RM310–495 每月\n交通: Shuttle bus/van to UTAR\n与校园的距离未公布\nstudent-life.html#fac-FAC-005\n到学生生活页面查看更多"
+    },
+    {
+      "id": "F16",
+      "innovation": 2,
+      "message": "hostel with a shuttle near Kampar",
+      "contains": [
+        "Shuttle"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 34.20100000000002,
+      "reply": "14 hostel(s) match: (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nWeStay Coliving - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nMore on the Student Life page\nDanish House (Westlake Homes) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM185 - RM380/pax\nTransport: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nMore on the Student Life page\nCondominium Timur Perdana - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM350/pax\n3 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-014\nMore on the Student Life page\nJHostel Management (Westlake) - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nMore on the Student Life page\nMH Unilodge Hostel - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM220 - RM460/pax\nTransport: Shuttle (listed by the DSA)\n2.7 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-011\nMore on the Student Life page\nAntz Village - DSA listing\nKampar · Hostel\nRoom rental (DSA listing; room type and period not stated): RM228 - RM338/pax\n3.9 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-015\nMore on the Student Life page"
+    },
+    {
+      "id": "F17",
+      "innovation": 2,
+      "message": "Is there a library at Sungai Long?",
+      "contains": [
+        "Mary Kuok Pick Hoo"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 12.907699999999977,
+      "reply": "1 facility(ies):<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nMary Kuok Pick Hoo Library, Sungai Long Campus\nSungai Long · Library\nHours: Reading Corners: daily 8 am-11 pm\nseat count not published\nDigital resources available\nstudent-life.html#fac-FAC-101\nMore on the Student Life page"
+    },
+    {
+      "id": "F18",
+      "innovation": 2,
+      "message": "laboratories at Kampar",
+      "contains": [
+        "FICT, Block N",
+        "FEGT"
+      ],
+      "_note": "Changed on 26 Nov 2026: the first version expected the Cisco lab, when Kampar had only the 12 FICT labs. With the 11 FEGT labs added, the answer shows the first 6 of 23 labs, one faculty at a time, and asks which faculty; the case now checks that both Kampar faculties are shown. The Cisco lab itself is checked by F11.",
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_facility",
+      "source": "rules",
+      "ms": 19.308299999999917,
+      "reply": "23 facility(ies): (showing the first 6; see the Facilities & Hostels section for all)<br>See the <a href=\"student-life.html#facilities\">Facilities</a> section of the Student Life page for photos and more.\nAlibaba Cloud Academy Skills Center (N008A)\nKampar · Laboratory\nAlibaba Cloud Academy Skills Center; Equipment: 22 PCs (21 student + 1 instructor), Microsoft Windows 11 Professional 64 bit, ViewSonic projector, Wireless dual-band ceiling access point, Cisco Packet Tracer 6.2 Student, Visual Studio Code, Microsoft SQL Server 2019, Oracle 21c, Docker Desktop, Unity, Kali Linux (VirtualBox image)\nFICT, Block N, room N008A\nstudent-life.html#fac-FAC-020\nMore on the Student Life page\nAnalogue Electronics Lab\nKampar · Laboratory\nElectronic Engineering laboratory (FEGT)\nFEGT Department of Electronic Engineering, Kampar\nstudent-life.html#fac-FAC-046\nMore on the Student Life page\nApple iMac Laboratory (N008B)\nKampar · Laboratory\nApple iMac Laboratory; Equipment: 21 PCs (20 student + 1 instructor), Mac OS and Microsoft Windows 11 Professional 64 bit, Apple Mac Mini A2686, ViewSonic projector, Xcode, Parallels Desktop, Unity, Microsoft Visual Studio 2022, Cisco Packet Tracer 6.2 Student, GNS3, Oracle 21c\nFICT, Block N, room N008B\nstudent-life.html#fac-FAC-021\nMore on the Student Life page\nAnalytical Laboratory (E014B)\nKampar · Laboratory\nEnvironmental Engineering laboratory (FEGT); Equipment: Particle Size Analyzer (PSA), Total Organic Carbon Analyzer (TOC), High Performance Liquid Chromatography (HPLC), Gas Chromatography (GC), Inductively Coupled Plasma Mass Spectrometry (ICP-MS)\nFEGT, Block E, room E014B\nstudent-life.html#fac-FAC-041\nMore on the Student Life page\nComputer Lab (N109B)\nKampar · Laboratory\nComputer Lab; Equipment: 21 PCs (20 student + 1 instructor), Microsoft Windows 11 Professional 64 bit 25H2, Acer Veriton M2640G, Anaconda3, Android Studio, Microsoft Azure CLI and PowerShell, PostgreSQL 14, Microsoft Power BI Desktop, UiPath Studio, Microsoft Visual Studio 2022 and 2026, Cisco Packet Tracer 6.2 and 8.2.1, Wireshark 4.4.6\nFICT, Block N, room N109B\nstudent-life.html#fac-FAC-027\nMore on the Student Life page\nBiochemistry Laboratory (E012A)\nKampar · Laboratory\nEnvironmental Engineering laboratory (FEGT); Equipment: Microbiological Incubator, Rotary Evaporator, BOD Incubator, BOD Meter with DO Probe, Vacuum Oven, Muffle Furnace\nFEGT, Block E, room E012A\nstudent-life.html#fac-FAC-039\nMore on the Student Life page"
+    },
+    {
+      "id": "F19",
+      "innovation": 2,
+      "history": [
+        "hostel near Kampar under RM400"
+      ],
+      "message": "what about double rooms?",
+      "contains": [
+        "No facility matches"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 21.040500000000065,
+      "reply": "No facility matches these filters. Try a higher rent limit or another room type."
+    },
+    {
+      "id": "F20",
+      "innovation": 2,
+      "message": "asrama dalam 2 km dari Kampar",
+      "contains": [
+        "WeStay Coliving"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_hostel",
+      "source": "rules",
+      "ms": 31.829600000000028,
+      "reply": "7 asrama sepadan: (menunjukkan 6 yang pertama; lihat bahagian Kemudahan & Asrama untuk semua)<br>Harga setakat 15 Ogos 2025 dan tertakluk kepada perubahan.<br>Lihat bahagian <a href=\"student-life.html#facilities\">Facilities</a> di halaman Kehidupan Pelajar untuk gambar dan maklumat lanjut.\nWeStay Coliving - DSA listing\nKampar · Asrama\nSewa bilik (senarai DSA; jenis bilik dan tempoh tidak dinyatakan): RM170 - RM340/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-019\nLagi di halaman Kehidupan Pelajar\nDanish House (Westlake Homes) - DSA listing\nKampar · Asrama\nSewa bilik (senarai DSA; jenis bilik dan tempoh tidak dinyatakan): RM185 - RM380/pax\nPengangkutan: Van (listed by the DSA)\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-009\nLagi di halaman Kehidupan Pelajar\nJHostel Management (Westlake) - DSA listing\nKampar · Asrama\nSewa bilik (senarai DSA; jenis bilik dan tempoh tidak dinyatakan): RM200 - RM320/pax\n1.6 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-016\nLagi di halaman Kehidupan Pelajar\nParticular Danish House @ Kampar (off-campus)\nKampar · Asrama\nBilik bujang RM310–495 sebulan\nPengangkutan: Shuttle bus/van to UTAR\njarak ke kampus tidak diterbitkan\nstudent-life.html#fac-FAC-005\nLagi di halaman Kehidupan Pelajar\nWestlake Villas Condominium - DSA listing\nKampar · Asrama\nSewa bilik (senarai DSA; jenis bilik dan tempoh tidak dinyatakan): RM350 - RM425/pax\nPengangkutan: Shuttle (listed by the DSA)\n1.7 km\nDSA Kampar, Room C113, Student Pavilion I, tel. 05-468 8888 ext. 2280\nstudent-life.html#fac-FAC-012\nLagi di halaman Kehidupan Pelajar\nWestlake Villa @ Kampar (off-campus)\nKampar · Asrama\nBilik bujang RM550–650 sebulan; Bilik berkongsi RM750–900 sebulan\nPengangkutan: Shuttle bus/van to UTAR\njarak ke kampus tidak diterbitkan\nstudent-life.html#fac-FAC-004\nLagi di halaman Kehidupan Pelajar"
+    },
+    {
+      "id": "C01",
+      "innovation": 3,
+      "message": "What clubs are there at Kampar?",
+      "contains": [
+        "Photography Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 36.33459999999991,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies Recruitment Drive November 2026\nKampar · UTAR Kampar Campus (venue not stated in the notice)\n2 November 2026\nPast event\nHeld from 2 to 4 November 2026 at the Kampar Campus (3 to 5 November at Sungai Long) for new students to join clubs and societies.\nstudent-life.html#evt-EVT-210\nMore on the Student Life page\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\nKampar · Heritage Hall (A001), UTAR Kampar Campus\n1 August 2026\nPast event\nHeld on Saturday 1 August 2026, 8.00 am to 5.00 pm.\nstudent-life.html#evt-EVT-209\nMore on the Student Life page\nVoter Education Programme\nKampar · UTAR Kampar Campus\n30 July 2026\nPast event\nHeld on Thursday 30 July 2026 at the Kampar Campus.\nstudent-life.html#evt-EVT-208\nMore on the Student Life page\nPhotography Society\nKampar · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\nMore on the Student Life page\nFilm Club\nKampar · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\nMore on the Student Life page\nSports Club\nKampar · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\nMore on the Student Life page\nWushu Club\nKampar · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\nMore on the Student Life page\nKarate-do Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\nMore on the Student Life page\nTaekwondo Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\nMore on the Student Life page\nInternational Friendship Society\nKampar · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\nMore on the Student Life page\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\nMore on the Student Life page\nAsian Cultural Society\nKampar · General Interest Group\nculture, international, performing, social\nstudent-life.html#club-CLB-111\nMore on the Student Life page\nBaking and Cooking Club\nKampar · General Interest Group\nfood, creative, social\nstudent-life.html#club-CLB-112\nMore on the Student Life page"
+    },
+    {
+      "id": "C02",
+      "innovation": 3,
+      "message": "upcoming events on campus",
+      "contains": [
+        "No upcoming events have been announced yet",
+        "Recruitment Drive November 2026"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 19.04930000000013,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies Recruitment Drive November 2026\nKampar · UTAR Kampar Campus (venue not stated in the notice)\n2 November 2026\nPast event\nHeld from 2 to 4 November 2026 at the Kampar Campus (3 to 5 November at Sungai Long) for new students to join clubs and societies.\nstudent-life.html#evt-EVT-210\nMore on the Student Life page\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\nKampar · Heritage Hall (A001), UTAR Kampar Campus\n1 August 2026\nPast event\nHeld on Saturday 1 August 2026, 8.00 am to 5.00 pm.\nstudent-life.html#evt-EVT-209\nMore on the Student Life page\nVoter Education Programme\nKampar · UTAR Kampar Campus\n30 July 2026\nPast event\nHeld on Thursday 30 July 2026 at the Kampar Campus.\nstudent-life.html#evt-EVT-208\nMore on the Student Life page\nPhotography Society\nKampar · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\nMore on the Student Life page\nFilm Club\nKampar · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\nMore on the Student Life page\nSports Club\nKampar · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\nMore on the Student Life page\nWushu Club\nKampar · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\nMore on the Student Life page\nKarate-do Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\nMore on the Student Life page\nTaekwondo Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\nMore on the Student Life page\nInternational Friendship Society\nKampar · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\nMore on the Student Life page\nUTAR Sungai Long Toastmasters Club\nSungai Long · Public speaking (Toastmasters)\npublic-speaking, leadership, social\nstudent-life.html#club-CLB-108\nMore on the Student Life page\nUTAR Sungai Long Dance Club\nSungai Long · Performing and Creative Group\nperforming, arts, fitness, social\nstudent-life.html#club-CLB-109\nMore on the Student Life page\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\nMore on the Student Life page"
+    },
+    {
+      "id": "C03",
+      "innovation": 3,
+      "message": "Is there a Toastmasters club at Sungai Long?",
+      "contains": [
+        "Toastmasters"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 13.258800000000065,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies promotion and recruitment session (January 2024 orientation)\nSungai Long · UTAR Sungai Long Campus\n19 February 2024\nPast event\nScheduled from 19 to 23 February 2024 in the January 2024 orientation programme of the Sungai Long Campus.\nstudent-life.html#evt-EVT-204\nMore on the Student Life page\nClubs and Societies Recruitment Drive 2023\nSungai Long · Multipurpose Hall, UTAR Sungai Long Campus\n4 July 2023\nPast event\nHeld from 4 to 6 July 2023, with 61 clubs and societies present to recruit new members.\nstudent-life.html#evt-EVT-203\nMore on the Student Life page\nUTAR Sungai Long Toastmasters Club\nSungai Long · Public speaking (Toastmasters)\npublic-speaking, leadership, social\nstudent-life.html#club-CLB-108\nMore on the Student Life page\nUTAR Sungai Long Dance Club\nSungai Long · Performing and Creative Group\nperforming, arts, fitness, social\nstudent-life.html#club-CLB-109\nMore on the Student Life page"
+    },
+    {
+      "id": "C04",
+      "innovation": 3,
+      "message": "When was the last clubs recruitment drive at Kampar?",
+      "contains": [
+        "Recruitment Drive November 2026"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 13.909199999999828,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies Recruitment Drive November 2026\nKampar · UTAR Kampar Campus (venue not stated in the notice)\n2 November 2026\nPast event\nHeld from 2 to 4 November 2026 at the Kampar Campus (3 to 5 November at Sungai Long) for new students to join clubs and societies.\nstudent-life.html#evt-EVT-210\nMore on the Student Life page\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\nKampar · Heritage Hall (A001), UTAR Kampar Campus\n1 August 2026\nPast event\nHeld on Saturday 1 August 2026, 8.00 am to 5.00 pm.\nstudent-life.html#evt-EVT-209\nMore on the Student Life page\nVoter Education Programme\nKampar · UTAR Kampar Campus\n30 July 2026\nPast event\nHeld on Thursday 30 July 2026 at the Kampar Campus.\nstudent-life.html#evt-EVT-208\nMore on the Student Life page\nPhotography Society\nKampar · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\nMore on the Student Life page\nFilm Club\nKampar · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\nMore on the Student Life page\nSports Club\nKampar · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\nMore on the Student Life page\nWushu Club\nKampar · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\nMore on the Student Life page\nKarate-do Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\nMore on the Student Life page\nTaekwondo Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\nMore on the Student Life page\nInternational Friendship Society\nKampar · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\nMore on the Student Life page\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\nMore on the Student Life page\nAsian Cultural Society\nKampar · General Interest Group\nculture, international, performing, social\nstudent-life.html#club-CLB-111\nMore on the Student Life page\nBaking and Cooking Club\nKampar · General Interest Group\nfood, creative, social\nstudent-life.html#club-CLB-112\nMore on the Student Life page"
+    },
+    {
+      "id": "C05",
+      "innovation": 3,
+      "message": "list of societies at Kampar",
+      "contains": [
+        "Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 14.080500000000029,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies Recruitment Drive November 2026\nKampar · UTAR Kampar Campus (venue not stated in the notice)\n2 November 2026\nPast event\nHeld from 2 to 4 November 2026 at the Kampar Campus (3 to 5 November at Sungai Long) for new students to join clubs and societies.\nstudent-life.html#evt-EVT-210\nMore on the Student Life page\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\nKampar · Heritage Hall (A001), UTAR Kampar Campus\n1 August 2026\nPast event\nHeld on Saturday 1 August 2026, 8.00 am to 5.00 pm.\nstudent-life.html#evt-EVT-209\nMore on the Student Life page\nVoter Education Programme\nKampar · UTAR Kampar Campus\n30 July 2026\nPast event\nHeld on Thursday 30 July 2026 at the Kampar Campus.\nstudent-life.html#evt-EVT-208\nMore on the Student Life page\nPhotography Society\nKampar · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\nMore on the Student Life page\nFilm Club\nKampar · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\nMore on the Student Life page\nSports Club\nKampar · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\nMore on the Student Life page\nWushu Club\nKampar · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\nMore on the Student Life page\nKarate-do Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\nMore on the Student Life page\nTaekwondo Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\nMore on the Student Life page\nInternational Friendship Society\nKampar · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\nMore on the Student Life page\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\nMore on the Student Life page\nAsian Cultural Society\nKampar · General Interest Group\nculture, international, performing, social\nstudent-life.html#club-CLB-111\nMore on the Student Life page\nBaking and Cooking Club\nKampar · General Interest Group\nfood, creative, social\nstudent-life.html#club-CLB-112\nMore on the Student Life page"
+    },
+    {
+      "id": "C06",
+      "innovation": 3,
+      "message": "kelab di Kampar",
+      "contains": [
+        "Photography Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 15.111900000000105,
+      "reply": "Belum ada acara akan datang yang diumumkan. Acara dan kelab ditunjukkan di bawah.<br>Lihat bahagian <a href=\"student-life.html#clubs\">Clubs & Events</a> di halaman Kehidupan Pelajar untuk gambar dan maklumat lanjut.\nClubs and Societies Recruitment Drive November 2026\nKampar · UTAR Kampar Campus (venue not stated in the notice)\n2 November 2026\nAcara lepas\nDiadakan pada 2 hingga 4 November 2026 di Kampus Kampar (3 hingga 5 November di Sungai Long) untuk pelajar baharu menyertai kelab dan persatuan.\nstudent-life.html#evt-EVT-210\nLagi di halaman Kehidupan Pelajar\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\nKampar · Heritage Hall (A001), UTAR Kampar Campus\n1 Ogos 2026\nAcara lepas\nDiadakan pada Sabtu 1 Ogos 2026, 8.00 pagi hingga 5.00 petang.\nstudent-life.html#evt-EVT-209\nLagi di halaman Kehidupan Pelajar\nVoter Education Programme\nKampar · UTAR Kampar Campus\n30 Julai 2026\nAcara lepas\nDiadakan pada Khamis 30 Julai 2026 di Kampus Kampar.\nstudent-life.html#evt-EVT-208\nLagi di halaman Kehidupan Pelajar\nPhotography Society\nKampar · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\nLagi di halaman Kehidupan Pelajar\nFilm Club\nKampar · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\nLagi di halaman Kehidupan Pelajar\nSports Club\nKampar · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\nLagi di halaman Kehidupan Pelajar\nWushu Club\nKampar · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\nLagi di halaman Kehidupan Pelajar\nKarate-do Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\nLagi di halaman Kehidupan Pelajar\nTaekwondo Club\nKampar · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\nLagi di halaman Kehidupan Pelajar\nInternational Friendship Society\nKampar · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\nLagi di halaman Kehidupan Pelajar\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\nLagi di halaman Kehidupan Pelajar\nAsian Cultural Society\nKampar · General Interest Group\nculture, international, performing, social\nstudent-life.html#club-CLB-111\nLagi di halaman Kehidupan Pelajar\nBaking and Cooking Club\nKampar · General Interest Group\nfood, creative, social\nstudent-life.html#club-CLB-112\nLagi di halaman Kehidupan Pelajar"
+    },
+    {
+      "id": "C07",
+      "innovation": 3,
+      "message": "金宝校区有哪些社团",
+      "contains": [
+        "Photography Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 24.27870000000007,
+      "reply": "目前尚未公布即将举行的活动。 活动和社团见下方。<br>更多照片请到学生生活页面的 <a href=\"student-life.html#clubs\">Clubs & Events</a> 部分查看。\nClubs and Societies Recruitment Drive November 2026\n金宝 · UTAR Kampar Campus (venue not stated in the notice)\n2026年11月2日\n已举办的活动\n于 2026 年 11 月 2 日至 4 日在金宝校区举行（双溪龙为 11 月 3 日至 5 日），让新生加入社团。\nstudent-life.html#evt-EVT-210\n到学生生活页面查看更多\nInternational Youth Development Conference: Next-Gen Minds: Youth Leading in an AI-Drive World\n金宝 · Heritage Hall (A001), UTAR Kampar Campus\n2026年8月1日\n已举办的活动\n于 2026 年 8 月 1 日（星期六）上午 8 时至下午 5 时举行。\nstudent-life.html#evt-EVT-209\n到学生生活页面查看更多\nVoter Education Programme\n金宝 · UTAR Kampar Campus\n2026年7月30日\n已举办的活动\n于 2026 年 7 月 30 日（星期四）在金宝校区举行。\nstudent-life.html#evt-EVT-208\n到学生生活页面查看更多\nPhotography Society\n金宝 · Performing and Creative Group\nphotography, creative, media, arts\nstudent-life.html#club-CLB-101\n到学生生活页面查看更多\nFilm Club\n金宝 · Performing and Creative Group\nfilm, creative, media, arts, drama\nstudent-life.html#club-CLB-102\n到学生生活页面查看更多\nSports Club\n金宝 · Recreation, Sports & Games Group\nsports, badminton, fitness, tournament\nstudent-life.html#club-CLB-103\n到学生生活页面查看更多\nWushu Club\n金宝 · Self-defence Group\nmartial-arts, fitness, sports, tournament\nstudent-life.html#club-CLB-104\n到学生生活页面查看更多\nKarate-do Club\n金宝 · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-105\n到学生生活页面查看更多\nTaekwondo Club\n金宝 · Self-defence Group\nmartial-arts, self-defence, fitness, sports, tournament\nstudent-life.html#club-CLB-106\n到学生生活页面查看更多\nInternational Friendship Society\n金宝 · General Interest Group\ninternational, culture, social\nstudent-life.html#club-CLB-107\n到学生生活页面查看更多\nAgensi Kaunselling dan Pengurusan Kredit (AKPK) Club\n金宝 · General Interest Group\nservice, community, leadership\nstudent-life.html#club-CLB-110\n到学生生活页面查看更多\nAsian Cultural Society\n金宝 · General Interest Group\nculture, international, performing, social\nstudent-life.html#club-CLB-111\n到学生生活页面查看更多\nBaking and Cooking Club\n金宝 · General Interest Group\nfood, creative, social\nstudent-life.html#club-CLB-112\n到学生生活页面查看更多"
+    },
+    {
+      "id": "C08",
+      "innovation": 3,
+      "message": "How do I get a student visa?",
+      "contains": [
+        "EMGS"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 13.00709999999981,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-339\">Do international students need a Single Entry Visa?</a></b><br>Yes. Get the Single Entry Visa (SEV) from a Malaysian mission overseas or as an e-visa before you enter Malaysia, and email a scan to diss@utar.edu.my or diss-sl@utar.edu.my. The SEV must be used within 3 months of issue. Ask DISS before you buy your flight ticket.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-303\">What support is provided for international student visa and arrival?</a></b><br>UTAR DISS provides guidance on EMGS visa approval (eVAL) and the Student Pass, airport pickup at KLIA/KLIA2, and the Buddy Programme for arriving international students.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C09",
+      "innovation": 3,
+      "message": "airport pickup",
+      "contains": [
+        "KLIA"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.984900000000152,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-308\">How do I arrange airport pickup as an international student?</a></b><br>UTAR DISS provides airport pickup at KLIA/KLIA2 for arriving international students. Submit the Airport Pickup form at least 20 days before you arrive. Ask DISS before you book your flight, after you receive your eVAL and SEV.<br>Source: <a href=\"https://diss.utar.edu.my/Procedure_International_Student_Arrival.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-303\">What support is provided for international student visa and arrival?</a></b><br>UTAR DISS provides guidance on EMGS visa approval (eVAL) and the Student Pass, airport pickup at KLIA/KLIA2, and the Buddy Programme for arriving international students.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C10",
+      "innovation": 3,
+      "message": "Where do I meet UTAR staff at KLIA?",
+      "contains": [
+        "Counter 59 and 60"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 10.327199999999948,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-340\">Where do I meet UTAR staff when I land at KLIA?</a></b><br>The meeting point is Counter 59 and 60 near the Immigration office at KLIA. Bring your eVAL, Single Entry Visa, passport and offer letter. Submit the Airport Pickup form at least 20 days before you arrive.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-303\">What support is provided for international student visa and arrival?</a></b><br>UTAR DISS provides guidance on EMGS visa approval (eVAL) and the Student Pass, airport pickup at KLIA/KLIA2, and the Buddy Programme for arriving international students.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C11",
+      "innovation": 3,
+      "message": "How long does the eVAL take?",
+      "contains": [
+        "6 to 8 weeks"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 10.10310000000004,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-338\">How long does the EMGS visa approval letter (eVAL) take?</a></b><br>Around 6 to 8 weeks, depending on the evaluation by EMGS and the Immigration Department. An approved eVAL is valid for 6 months. The process starts after you pay your first student bill and send the proof of payment to diss@utar.edu.my, when DISS applies for your Student Pass through EMGS.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-309\">Who helps international students with the EMGS visa approval (eVAL) and Student Pass?</a></b><br>UTAR DISS provides guidance on EMGS visa approval (eVAL) and the Student Pass for international students.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C12",
+      "innovation": 3,
+      "message": "Can international students work part-time?",
+      "contains": [
+        "strictly forbidden"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.816800000000057,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-342\">Can international students work part-time while studying?</a></b><br>No. UTAR international students holding a Student Pass are strictly forbidden to take any kind of employment.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-352\">Are there cultural events for international students?</a></b><br>Yes. DISS and CEE organise cultural exchange events from time to time, and students can register to join. For example, DISS held a Chinese New Year dinner for international students at Kampar in February 2024.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C13",
+      "innovation": 3,
+      "message": "Do I need a single entry visa?",
+      "contains": [
+        "3 months"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.854499999999916,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-339\">Do international students need a Single Entry Visa?</a></b><br>Yes. Get the Single Entry Visa (SEV) from a Malaysian mission overseas or as an e-visa before you enter Malaysia, and email a scan to diss@utar.edu.my or diss-sl@utar.edu.my. The SEV must be used within 3 months of issue. Ask DISS before you buy your flight ticket.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-340\">Where do I meet UTAR staff when I land at KLIA?</a></b><br>The meeting point is Counter 59 and 60 near the Immigration office at KLIA. Bring your eVAL, Single Entry Visa, passport and offer letter. Submit the Airport Pickup form at least 20 days before you arrive.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C14",
+      "innovation": 3,
+      "message": "How do I renew my student pass?",
+      "contains": [
+        "80%",
+        "2.00"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 10.061200000000099,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-343\">How do I renew my Student Pass each year?</a></b><br>Renew it 3 months before it expires. You need at least 80% attendance in scheduled classes and a minimum CGPA of 2.00 with satisfactory academic performance, and you must pay the renewal fee.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-347\">When will my Student Pass be issued?</a></b><br>Normally within the 30-day period of the special pass. It is endorsed after you pass the Malaysian medical screening and DISS receives the supporting documents from EMGS.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C15",
+      "innovation": 3,
+      "message": "Are there scholarships for international students?",
+      "contains": [
+        "does not provide scholarships"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 31.743700000000217,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-344\">Are there scholarships for international students?</a></b><br>UTAR does not provide scholarships for international students. Ask the Department of Scholarships and Financial Aid (DSFA) about any other aid that may apply.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-348\">Where do international students stay, and how do they get to campus?</a></b><br>There are a few hostels near the campus, and DISS helps new international students check in to their pre-booked hostel when they arrive. UTAR shuttle buses stop at set bus stops; at Kampar, students can also cycle.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C16",
+      "innovation": 3,
+      "message": "What is the Buddy Programme?",
+      "contains": [
+        "senior and junior"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.777199999999993,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-310\">What is the Buddy Programme?</a></b><br>The Buddy Programme is a bridge between senior and junior international students, run by UTAR DISS.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-303\">What support is provided for international student visa and arrival?</a></b><br>UTAR DISS provides guidance on EMGS visa approval (eVAL) and the Student Pass, airport pickup at KLIA/KLIA2, and the Buddy Programme for arriving international students.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C17",
+      "innovation": 3,
+      "message": "When should international students arrive in Malaysia?",
+      "contains": [
+        "one week"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 10.248499999999922,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-346\">Can I travel around Malaysia right after I arrive?</a></b><br>Not at first. New international students may not leave West Malaysia or go to East Malaysia during the 30-day period on the special pass. You can travel after you pass the medical screening and your Student Pass is endorsed.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-321\">When should international students arrive in Malaysia?</a></b><br>International students are advised to arrive at UTAR at least one week before the trimester starts.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C18",
+      "innovation": 3,
+      "message": "medical screening for international students",
+      "contains": [
+        "7 days"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.229399999999941,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-341\">Do I need a medical check-up as an international student?</a></b><br>Since June 2019 you fill in the EMGS Health Declaration Form with your Student Pass application, and no medical check-up at home is needed if you are healthy. After arrival, you have a medical screening at an EMGS-appointed clinic in Malaysia within 7 days; DISS arranges the date. Avoid taking medication for at least one week before arrival unless your doctor says it is necessary, and tell DISS. Students who fail the screening are deported.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-346\">Can I travel around Malaysia right after I arrive?</a></b><br>Not at first. New international students may not leave West Malaysia or go to East Malaysia during the 30-day period on the special pass. You can travel after you pass the medical screening and your Student Pass is endorsed.<br>Source: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C19",
+      "innovation": 3,
+      "message": "接机",
+      "contains": [
+        "KLIA"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 11.908500000000004,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-303\">国际学生的签证和抵达有哪些支援？</a></b><br>UTAR 国际学生服务处（DISS）提供 EMGS 签证批准（eVAL）和学生准证的指导、吉隆坡国际机场（KLIA/KLIA2）接机，以及为新抵达的国际学生而设的 Buddy 伙伴计划。<br>来源: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-308\">国际学生如何安排接机？</a></b><br>UTAR 国际学生服务处（DISS）为新抵达的国际学生提供吉隆坡国际机场（KLIA/KLIA2）接机服务。请在抵达前至少 20 天提交接机表格。收到 eVAL 和 SEV 之后、订机票之前，请先咨询 DISS。<br>来源: <a href=\"https://diss.utar.edu.my/Procedure_International_Student_Arrival.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "C20",
+      "innovation": 3,
+      "message": "pembaharuan pas pelajar antarabangsa",
+      "contains": [
+        "80%"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_intl",
+      "source": "rules",
+      "ms": 9.794000000000096,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-343\">Bagaimanakah saya memperbaharui Pas Pelajar setiap tahun?</a></b><br>Perbaharui 3 bulan sebelum tamat tempoh. Anda memerlukan kehadiran sekurang-kurangnya 80% dalam kelas berjadual dan CGPA minimum 2.00 dengan prestasi akademik yang memuaskan, dan anda mesti membayar yuran pembaharuan.<br>Sumber: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-309\">Siapakah yang membantu pelajar antarabangsa dengan kelulusan visa EMGS (eVAL) dan Pas Pelajar?</a></b><br>DISS UTAR menyediakan panduan tentang kelulusan visa EMGS (eVAL) dan Pas Pelajar untuk pelajar antarabangsa.<br>Sumber: <a href=\"https://diss.utar.edu.my/FAQ.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q01",
+      "innovation": 4,
+      "message": "What is the emergency number at Kampar campus?",
+      "contains": [
+        "016-210 0863"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 9.564100000000053,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-306\">What is the police phone number near the Kampar Campus?</a></b><br>The Kampar Police can be reached at 05-4652222. For an emergency on campus, report to the Department of Safety and Security (DSS) during office hours, or call the emergency number posted on each floor of campus buildings after hours.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-302\">What should students do in a safety emergency on Kampar Campus?</a></b><br>During office hours, report to the Department of Safety and Security (DSS). After hours, call the emergency number posted on each floor of campus buildings or approach the nearest security guard. The DSS emergency hotline shown on the DSS Kampar website is 016-210 0863. The Kampar Police can be reached at 05-4652222.<br>Source: <a href=\"https://dss.kpr.utar.edu.my\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q02",
+      "innovation": 4,
+      "message": "I lost my phone on campus at Kampar",
+      "contains": [
+        "C102"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 9.617500000000064,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-325\">How do I contact the Department of Safety and Security (DSS) at Kampar Campus?</a></b><br>DSS Kampar is at Room C102, Student Pavilion I (Block C). The 24-hour DSS hotline is 016-210 0863. Office phone 05-468 8888 ext. 2220, 2221, 2222 or 2518; email dss.kpr@utar.edu.my. DSS handles access control, parking and traffic, lost and found, keys and safety response.<br>Source: <a href=\"https://dss.kpr.utar.edu.my/Contact-Us.php\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-326\">What should I do if I lose something on Kampar Campus?</a></b><br>Report it to the Department of Safety and Security (DSS); you will be contacted if it is found. DSS publishes a list of unclaimed found items. To claim an item, visit the DSS office at Room C102, Student Pavilion I (Block C) during office hours.<br>Source: <a href=\"https://dss.kpr.utar.edu.my/List_of_Unclaimed_Found_Items_-_Kampar_Campus.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q03",
+      "innovation": 4,
+      "message": "Kampar police phone number",
+      "contains": [
+        "05-4652222"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 16.585900000000038,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-306\">What is the police phone number near the Kampar Campus?</a></b><br>The Kampar Police can be reached at 05-4652222. For an emergency on campus, report to the Department of Safety and Security (DSS) during office hours, or call the emergency number posted on each floor of campus buildings after hours.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q04",
+      "innovation": 4,
+      "message": "How do I report a scam?",
+      "contains": [
+        "997"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 8.566900000000032,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-329\">How can I protect myself from scams?</a></b><br>Before any transfer, check the bank account or phone number at https://semakmule.rmp.gov.my. If you suspect a scam, call the National Scam Response Centre at 997 (8:00 am to 8:00 pm). Report suspicious people or activity on campus to the DSS at 016-210 0863.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/safety-on-campus.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q05",
+      "innovation": 4,
+      "message": "Can I stay on campus after midnight?",
+      "contains": [
+        "guard"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 9.044200000000046,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-327\">Can I stay on Kampar Campus after midnight?</a></b><br>Security hours are from midnight to 6:00 am every day, including weekends and public holidays. Anyone staying on campus after midnight must inform the guard on duty at the guard house, who records the name, department, room, extension, mobile number and time in and out.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/safety-on-campus.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q06",
+      "innovation": 4,
+      "message": "Is counselling free?",
+      "contains": [
+        "free"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 9.716699999999946,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-314\">Is there free counselling for students?</a></b><br>Yes. Counselling is free for all UTAR students and confidential. Since 1 January 2023, the Counselling and Guidance Unit of the DSA (Sungai Long and Kampar campuses) has been the Centre for Healthy Minds and Wellbeing (CHMW). At Sungai Long, call extension 823 or 824 (main line 03-9086 0288) or register for a session online.<br>Source: <a href=\"https://dsa.sl.utar.edu.my/Centre_for_Healthy_Minds_-and-_Wellbeing.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q07",
+      "innovation": 4,
+      "message": "How do I book a counselling session at Kampar?",
+      "contains": [
+        "chmwkpronlineappt"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 9.21569999999997,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-331\">How do I book a counselling session at Kampar Campus?</a></b><br>Counselling by the Centre for Healthy Minds and Wellbeing (CHMW) is free and confidential, with counsellors registered with Lembaga Kaunselor Malaysia. Walk in to the DSA office (Room C113, Student Pavilion I, 1st floor), Monday to Friday 8:30 am-5:30 pm, or book online at https://tinyurl.com/chmwkpronlineappt. A session lasts 50 minutes, and a counsellor contacts you within 3 working days of your form. Phone 05-468 8888 ext. 2283, email chmwkpr@utar.edu.my. In a crisis on campus, call the DSS at 016-210 0863 (24 hours).<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Centre-for-Healthy-Minds-and-Wellbeing.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q08",
+      "innovation": 4,
+      "message": "How much is the campus bus fare at Kampar?",
+      "contains": [
+        "RM1.00"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 16.372700000000123,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-332\">Is there a campus bus at Kampar, and how much does it cost?</a></b><br>The UTAR bus shuttle runs at Kampar Campus from Monday to Friday, except public holidays; the route map and current schedules are on the DSA Bus Services page. A ride on the designated Kampar routes costs RM1.00, paid by e-wallet. A monthly pass costs RM35.00, valid from the 1st to the end of the month; apply from the 1st to the 15th of each month with the DSA Google Form and collect it at the DSA office, Room C113, Student Pavilion I. Enquiries: Ms Serena Chai, 05-468 8888 ext. 2280, chails@utar.edu.my.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Bus-Monthly-Pass.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q09",
+      "innovation": 4,
+      "message": "monthly bus pass price",
+      "contains": [
+        "RM35.00"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 11.815799999999854,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-332\">Is there a campus bus at Kampar, and how much does it cost?</a></b><br>The UTAR bus shuttle runs at Kampar Campus from Monday to Friday, except public holidays; the route map and current schedules are on the DSA Bus Services page. A ride on the designated Kampar routes costs RM1.00, paid by e-wallet. A monthly pass costs RM35.00, valid from the 1st to the end of the month; apply from the 1st to the 15th of each month with the DSA Google Form and collect it at the DSA office, Room C113, Student Pavilion I. Enquiries: Ms Serena Chai, 05-468 8888 ext. 2280, chails@utar.edu.my.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Bus-Monthly-Pass.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q10",
+      "innovation": 4,
+      "message": "Where can I eat on campus at Kampar?",
+      "contains": [
+        "Olive Place"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 10.908599999999979,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-334\">Where can I eat on Kampar Campus?</a></b><br>Open cafeterias at Student Pavilion 1, Student Pavilion 2, the FSC building, the FBF building and the Library block open 7 am-5 pm, Monday to Friday. The Olive Place Cafe in the FICT building opens 7 am-6 pm, Monday to Saturday, and ZUS Coffee at Student Pavilion 1 opens 9 am-4.40 pm, Monday to Friday. Student Pavilion 1 has Western, Malay, Chinese economy rice and noodle stalls, and Student Pavilion 2 has mixed rice and vegetarian stalls. Vending machines run 24/7 except on public holidays.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Cafeterias.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q11",
+      "innovation": 4,
+      "message": "Can I rent a bicycle at Kampar?",
+      "contains": [
+        "Cycledios"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 10.874399999999923,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-333\">Can I rent a bicycle at Kampar Campus?</a></b><br>Yes. Cycledios Campus runs a public bike share at Kampar Campus. Register in the CYCLEDIOS CAMPUS app (Android and iOS) and buy a campus pass: 5 days RM10, 30 days RM30 or 60 days RM50, with unlimited 30-minute unlocks on campus. Stations are at the Heritage Hall building, Learning Complex I, outside the East Gate entrance, the FEGT building and the FBF building. Office: 013-599 9133, cycledios.campus@gmail.com.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Cycledios.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q12",
+      "innovation": 4,
+      "message": "wheelchair access at Kampar campus",
+      "contains": [
+        "Wheelchairs"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 11.177799999999934,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-330\">What support is there for students with disabilities at Kampar Campus?</a></b><br>Wheelchairs are available at the DSS (Room C102, Student Pavilion I), the UTAR Library (Block G) and FICT (Block N, Room NF-022). Students with disabilities who register with the DSS get a special parking pass, and there are reserved parking spaces, designated lifts and washrooms in most buildings, and ramps. The sickbay is in Room C116, Student Pavilion I. Library staff can help if you contact the librarian in advance. Contact the DSA at 05-468 8888 ext. 2280 or dsa@utar.edu.my.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Disability-Support-Services.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q13",
+      "innovation": 4,
+      "message": "How do I find accommodation near Kampar?",
+      "contains": [
+        "landlord"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_accommodation",
+      "source": "rules",
+      "ms": 10.429499999999962,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-301\">How do new students find accommodation near UTAR Kampar?</a></b><br>The DSA compiles a listing of houses, flats, apartments and condominiums near the campus, and landlords may advertise through the DSA. Arrangements are strictly between the landlord and the student, and UTAR is not responsible for related problems. Estimated monthly living expenses (accommodation and food) are RM500-RM900.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q14",
+      "innovation": 4,
+      "message": "What is the cost of living in Kampar?",
+      "contains": [
+        "RM500"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_accommodation",
+      "source": "rules",
+      "ms": 10.656900000000178,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-301\">How do new students find accommodation near UTAR Kampar?</a></b><br>The DSA compiles a listing of houses, flats, apartments and condominiums near the campus, and landlords may advertise through the DSA. Arrangements are strictly between the landlord and the student, and UTAR is not responsible for related problems. Estimated monthly living expenses (accommodation and food) are RM500-RM900.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q15",
+      "innovation": 4,
+      "message": "Is free accommodation available for needy students?",
+      "contains": [
+        "chails@utar.edu.my"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_accommodation",
+      "source": "rules",
+      "ms": 9.79300000000012,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-323\">Is free accommodation available for needy students at Kampar?</a></b><br>Yes. The DSA offers free accommodation for needy students. To get the application form, email Ms Serena Chai at chails@utar.edu.my; enquiries 05-468 8888 ext. 2280.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Accommodation-Listing.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q16",
+      "innovation": 4,
+      "message": "Is UTAR responsible for my tenancy problems?",
+      "contains": [
+        "not responsible"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_accommodation",
+      "source": "rules",
+      "ms": 9.509500000000116,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-305\">Is UTAR responsible for problems with an off-campus tenancy?</a></b><br>No. Tenancy arrangements are strictly between the landlord and the student, and UTAR is not responsible for related problems.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q17",
+      "innovation": 4,
+      "message": "Is there a hospital near Kampar campus?",
+      "contains": [
+        "05-618 1300"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 9.432399999999916,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-319\">Is there a hospital at Kampar Campus?</a></b><br>Hospital Universiti Tunku Abdul Rahman (UTAR Hospital) is in Kampar. 24/7 Accident &amp; Emergency line: 05-618 1300; general hotline: 05-618 1333; enquiries and appointments by WhatsApp: 012-968 3761. The DSA also announced a free 24-hour UTAR Hospital shuttle for students and staff (terms apply). On campus, the sickbay is in Room C116, Student Pavilion I.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q18",
+      "innovation": 4,
+      "message": "Are students covered by insurance?",
+      "contains": [
+        "Group Personal Accident"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 8.993399999999838,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-315\">Are students covered by insurance?</a></b><br>All registered local UTAR students at Kampar and Sungai Long are covered by a Group Personal Accident (GPA) policy for accidents that cause death or permanent disablement. Notify the university of a claim immediately, and no later than 14 days after the accident: DSA Kampar 05-468 8888 ext. 2280, DSA Sungai Long 03-9086 0288 ext. 830, email dsa@utar.edu.my. International students are covered by the Etiqa Family Takaful International Student Medical Insurance through EMGS (outpatient, inpatient and hospitalisation in Malaysia only); ask DISS.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Frequently_Asked_Questions.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q19",
+      "innovation": 4,
+      "message": "How do I join a UTAR sports team?",
+      "contains": [
+        "tryout"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_services",
+      "source": "rules",
+      "ms": 9.983200000000124,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-336\">How can I join a UTAR sports team?</a></b><br>Teams hold tryouts every trimester; watch the DSA social media and UTAR email for the dates (the October 2026 trimester tryouts ran from 27 October to 6 November 2026), or contact the Sports &amp; Recreation Unit at Gym Room C108, Student Pavilion I, ext. 2281. There is no strict limit on how many sports you join, but competitive teams train more, so keep your studies first.<br>Source: <a href=\"https://dsa.kpr.utar.edu.my/Frequently_Asked_Questions.php\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "Q20",
+      "innovation": 4,
+      "message": "金宝校园紧急电话",
+      "contains": [
+        "016"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_faq_safety",
+      "source": "rules",
+      "ms": 10.220799999999826,
+      "reply": "<b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-302\">在金宝校园遇到安全紧急情况应该怎么办？</a></b><br>办公时间内，请向安全与保安部（DSS）报告；下班后，请拨打校园大楼每层楼张贴的紧急电话，或联络最近的保安人员。DSS 金宝网站列出的紧急热线是 016-210 0863。金宝警方的电话是 05-4652222。<br>来源: <a href=\"https://dss.kpr.utar.edu.my\" target=\"_blank\" rel=\"noopener\">UTAR</a><br><br><b><a class=\"chat-jump\" href=\"student-life.html#faq-FAQ-306\">金宝校园附近的警察电话是多少？</a></b><br>金宝警方的电话是 05-4652222。校园内遇到紧急情况，办公时间请向安全与保安部（DSS）报告，下班后请拨打校园大楼每层楼张贴的紧急电话。<br>来源: <a href=\"https://dsa.kpr.utar.edu.my/\" target=\"_blank\" rel=\"noopener\">UTAR</a>"
+    },
+    {
+      "id": "R01",
+      "innovation": 5,
+      "message": "I like photography",
+      "contains": [
+        "Photography Society",
+        "Recommended because"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 24.399200000000064,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Photography Society\nKampar\n25% match\nRecommended because you share interests in: photography\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n2. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n3. Wushu Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-104\nMore on the Student Life page\n4. International Friendship Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-107\nMore on the Student Life page\n5. UTAR Sungai Long Toastmasters Club\nSungai Long\nTo explore\na club to explore\nstudent-life.html#club-CLB-108\nMore on the Student Life page"
+    },
+    {
+      "id": "R02",
+      "innovation": 5,
+      "message": "I love badminton and fitness",
+      "contains": [
+        "Sports Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 12.054200000000037,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Sports Club\nKampar\n50% match\nRecommended because you share interests in: badminton, fitness\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n2. Yoga Society\nKampar\n33% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-130\nMore on the Student Life page\n3. Dodgeball Club\nKampar\n25% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-144\nMore on the Student Life page\n4. Frisbee Club\nKampar\n25% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-146\nMore on the Student Life page\n5. Pickleball Club\nKampar\n25% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-147\nMore on the Student Life page"
+    },
+    {
+      "id": "R03",
+      "innovation": 5,
+      "message": "I enjoy music and singing",
+      "contains": [
+        "Music Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.369900000000143,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Music Club\nKampar\n33% match\nRecommended because you share interests in: music\nstudent-life.html#club-CLB-138\nMore on the Student Life page\n2. 24 Festive Drum Club\nKampar\n33% match\nRecommended because you share interests in: music\nstudent-life.html#club-CLB-148\nMore on the Student Life page\n3. Dance Club\nKampar\n25% match\nRecommended because you share interests in: music\nstudent-life.html#club-CLB-136\nMore on the Student Life page\n4. Chinese Orchestra Club\nKampar\n25% match\nRecommended because you share interests in: music\nstudent-life.html#club-CLB-139\nMore on the Student Life page\n5. Photography Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-101\nMore on the Student Life page"
+    },
+    {
+      "id": "R04",
+      "innovation": 5,
+      "message": "I like volunteering and helping others",
+      "contains": [
+        "Community Service Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.35609999999997,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. First Aid Society\nKampar\n67% match\nRecommended because you share interests in: service, volunteer\nstudent-life.html#club-CLB-142\nMore on the Student Life page\n2. Community Service Society\nKampar\n50% match\nRecommended because you share interests in: service, volunteer\nstudent-life.html#club-CLB-141\nMore on the Student Life page\n3. Agensi Kaunselling dan Pengurusan Kredit (AKPK) Club\nKampar\n25% match\nRecommended because you share interests in: service\nstudent-life.html#club-CLB-110\nMore on the Student Life page\n4. Catholic Students Society\nKampar\n25% match\nRecommended because you share interests in: service\nstudent-life.html#club-CLB-116\nMore on the Student Life page\n5. Christian Fellowship Society\nKampar\n25% match\nRecommended because you share interests in: service\nstudent-life.html#club-CLB-118\nMore on the Student Life page"
+    },
+    {
+      "id": "R05",
+      "innovation": 5,
+      "message": "I am interested in martial arts and self defence",
+      "contains": [
+        "Aikido Club|Hapkido Club|Karate-do Club|Taekwondo Club|Muay Thai Club|Wushu Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.416499999999814,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Aikido Club\nKampar\n67% match\nRecommended because you share interests in: martial-arts, self-defence\nstudent-life.html#club-CLB-149\nMore on the Student Life page\n2. Hapkido Club\nKampar\n67% match\nRecommended because you share interests in: martial-arts, self-defence\nstudent-life.html#club-CLB-150\nMore on the Student Life page\n3. Muay Thai Club\nKampar\n50% match\nRecommended because you share interests in: martial-arts, self-defence\nstudent-life.html#club-CLB-151\nMore on the Student Life page\n4. Karate-do Club\nKampar\n40% match\nRecommended because you share interests in: martial-arts, self-defence\nstudent-life.html#club-CLB-105\nMore on the Student Life page\n5. Taekwondo Club\nKampar\n40% match\nRecommended because you share interests in: martial-arts, self-defence\nstudent-life.html#club-CLB-106\nMore on the Student Life page"
+    },
+    {
+      "id": "R06",
+      "innovation": 5,
+      "message": "I like board games and strategy",
+      "contains": [
+        "Board Games Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.661100000000033,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. MathsFun Society\nKampar\n100% match\nRecommended because you share interests in: games, strategy\nstudent-life.html#club-CLB-125\nMore on the Student Life page\n2. Board Games Club\nKampar\n67% match\nRecommended because you share interests in: games, strategy\nstudent-life.html#club-CLB-143\nMore on the Student Life page\n3. E-Sports and Games Development Club\nKampar\n50% match\nRecommended because you share interests in: games, strategy\nstudent-life.html#club-CLB-120\nMore on the Student Life page\n4. Blockchain Club\nKampar\n33% match\nRecommended because you share interests in: strategy\nstudent-life.html#club-CLB-113\nMore on the Student Life page\n5. Finance and Investment Society\nKampar\n33% match\nRecommended because you share interests in: strategy\nstudent-life.html#club-CLB-121\nMore on the Student Life page"
+    },
+    {
+      "id": "R07",
+      "innovation": 5,
+      "message": "I'm into esports and gaming",
+      "contains": [
+        "E-Sports and Games Development Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.036699999999882,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. E-Sports and Games Development Club\nKampar\n50% match\nRecommended because you share interests in: games, esports\nstudent-life.html#club-CLB-120\nMore on the Student Life page\n2. MathsFun Society\nKampar\n33% match\nRecommended because you share interests in: games\nstudent-life.html#club-CLB-125\nMore on the Student Life page\n3. Board Games Club\nKampar\n25% match\nRecommended because you share interests in: games\nstudent-life.html#club-CLB-143\nMore on the Student Life page\n4. Photography Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n5. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page"
+    },
+    {
+      "id": "R08",
+      "innovation": 5,
+      "message": "I like cooking and food",
+      "contains": [
+        "Baking and Cooking Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.537000000000035,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Baking and Cooking Club\nKampar\n33% match\nRecommended because you share interests in: food\nstudent-life.html#club-CLB-112\nMore on the Student Life page\n2. Mindful Peace Tea Society\nKampar\n33% match\nRecommended because you share interests in: food\nstudent-life.html#club-CLB-126\nMore on the Student Life page\n3. Photography Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n4. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n5. Wushu Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-104\nMore on the Student Life page"
+    },
+    {
+      "id": "R09",
+      "innovation": 5,
+      "message": "I like dancing",
+      "contains": [
+        "Dance Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.340400000000045,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Indian Cultural and Language Society\nKampar\n33% match\nRecommended because you share interests in: performing\nstudent-life.html#club-CLB-122\nMore on the Student Life page\n2. Music Club\nKampar\n33% match\nRecommended because you share interests in: performing\nstudent-life.html#club-CLB-138\nMore on the Student Life page\n3. 24 Festive Drum Club\nKampar\n33% match\nRecommended because you share interests in: performing\nstudent-life.html#club-CLB-148\nMore on the Student Life page\n4. UTAR Sungai Long Dance Club\nSungai Long\n25% match\nRecommended because you share interests in: performing\nstudent-life.html#club-CLB-109\nMore on the Student Life page\n5. Asian Cultural Society\nKampar\n25% match\nRecommended because you share interests in: performing\nstudent-life.html#club-CLB-111\nMore on the Student Life page"
+    },
+    {
+      "id": "R10",
+      "innovation": 5,
+      "message": "I enjoy films and acting",
+      "contains": [
+        "Film Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.198499999999967,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Film Club\nKampar\n40% match\nRecommended because you share interests in: drama, film\nstudent-life.html#club-CLB-102\nMore on the Student Life page\n2. Drama and Public Speaking Society\nKampar\n20% match\nRecommended because you share interests in: drama\nstudent-life.html#club-CLB-137\nMore on the Student Life page\n3. Photography Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n4. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n5. Wushu Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-104\nMore on the Student Life page"
+    },
+    {
+      "id": "R11",
+      "innovation": 5,
+      "message": "I like hiking and the outdoors",
+      "contains": [
+        "Traveler|Nature and Pet Lovers Society|Frisbee Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.521799999999985,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Nature and Pet Lovers Society\nKampar\n33% match\nRecommended because you share interests in: outdoor\nstudent-life.html#club-CLB-128\nMore on the Student Life page\n2. Sustainable Development Society\nKampar\n33% match\nRecommended because you share interests in: outdoor\nstudent-life.html#club-CLB-134\nMore on the Student Life page\n3. Traveler's Den\nKampar\n33% match\nRecommended because you share interests in: outdoor\nstudent-life.html#club-CLB-145\nMore on the Student Life page\n4. Frisbee Club\nKampar\n33% match\nRecommended because you share interests in: outdoor\nstudent-life.html#club-CLB-146\nMore on the Student Life page\n5. Askar Wataniah\nKampar\n25% match\nRecommended because you share interests in: outdoor\nstudent-life.html#club-CLB-140\nMore on the Student Life page"
+    },
+    {
+      "id": "R12",
+      "innovation": 5,
+      "message": "I like culture and meeting international friends",
+      "contains": [
+        "International Friendship Society|Japanese Culture Club|Asian Cultural Society|UTAR China Student Association"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.444099999999935,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. International Friendship Society\nKampar\n100% match\nRecommended because you share interests in: social, international, culture\nstudent-life.html#club-CLB-107\nMore on the Student Life page\n2. Japanese Culture Club\nKampar\n100% match\nRecommended because you share interests in: social, international, culture\nstudent-life.html#club-CLB-124\nMore on the Student Life page\n3. UTAR China Student Association\nKampar\n100% match\nRecommended because you share interests in: social, international, culture\nstudent-life.html#club-CLB-129\nMore on the Student Life page\n4. Asian Cultural Society\nKampar\n75% match\nRecommended because you share interests in: social, international, culture\nstudent-life.html#club-CLB-111\nMore on the Student Life page\n5. World History Club\nKampar\n67% match\nRecommended because you share interests in: social, culture\nstudent-life.html#club-CLB-133\nMore on the Student Life page"
+    },
+    {
+      "id": "R13",
+      "innovation": 5,
+      "message": "I like yoga",
+      "contains": [
+        "Yoga Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 10.106899999999996,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Yoga Society\nKampar\n50% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-130\nMore on the Student Life page\n2. Dodgeball Club\nKampar\n33% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-144\nMore on the Student Life page\n3. Frisbee Club\nKampar\n33% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-146\nMore on the Student Life page\n4. Pickleball Club\nKampar\n33% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-147\nMore on the Student Life page\n5. Aikido Club\nKampar\n33% match\nRecommended because you share interests in: fitness\nstudent-life.html#club-CLB-149\nMore on the Student Life page"
+    },
+    {
+      "id": "R14",
+      "innovation": 5,
+      "message": "I like public speaking",
+      "contains": [
+        "Drama and Public Speaking Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 9.804499999999962,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. UTAR Sungai Long Toastmasters Club\nSungai Long\n33% match\nRecommended because you share interests in: public-speaking\nstudent-life.html#club-CLB-108\nMore on the Student Life page\n2. Drama and Public Speaking Society\nKampar\n25% match\nRecommended because you share interests in: public-speaking\nstudent-life.html#club-CLB-137\nMore on the Student Life page\n3. Photography Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n4. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n5. Wushu Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-104\nMore on the Student Life page"
+    },
+    {
+      "id": "R15",
+      "innovation": 5,
+      "message": "我喜欢摄影",
+      "contains": [
+        "Photography Society"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 14.736599999999953,
+      "reply": "<b>根据你的兴趣推荐的社团</b><br>更多照片请到学生生活页面的 <a href=\"student-life.html#recommend\">Find My Club</a> 部分查看。\n1. Photography Society\n金宝\n匹配度 25%\n推荐原因：你们有共同的兴趣: photography\nstudent-life.html#club-CLB-101\n到学生生活页面查看更多\n2. Sports Club\n金宝\n值得一试\n值得一试的社团\nstudent-life.html#club-CLB-103\n到学生生活页面查看更多\n3. Wushu Club\n金宝\n值得一试\n值得一试的社团\nstudent-life.html#club-CLB-104\n到学生生活页面查看更多\n4. International Friendship Society\n金宝\n值得一试\n值得一试的社团\nstudent-life.html#club-CLB-107\n到学生生活页面查看更多\n5. UTAR Sungai Long Toastmasters Club\n双溪龙\n值得一试\n值得一试的社团\nstudent-life.html#club-CLB-108\n到学生生活页面查看更多"
+    },
+    {
+      "id": "R16",
+      "innovation": 5,
+      "message": "saya suka sukan dan badminton",
+      "contains": [
+        "Sports Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 11.154799999999796,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Sports Club\nKampar\n50% match\nRecommended because you share interests in: sports, badminton\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n2. Dodgeball Club\nKampar\n25% match\nRecommended because you share interests in: sports\nstudent-life.html#club-CLB-144\nMore on the Student Life page\n3. Frisbee Club\nKampar\n25% match\nRecommended because you share interests in: sports\nstudent-life.html#club-CLB-146\nMore on the Student Life page\n4. Pickleball Club\nKampar\n25% match\nRecommended because you share interests in: sports\nstudent-life.html#club-CLB-147\nMore on the Student Life page\n5. Wushu Club\nKampar\n20% match\nRecommended because you share interests in: sports\nstudent-life.html#club-CLB-104\nMore on the Student Life page"
+    },
+    {
+      "id": "R17",
+      "innovation": 5,
+      "message": "recommend a club for me",
+      "contains": [
+        "interest quiz"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 16.922399999999925,
+      "reply": "Let's find clubs that suit you with a quick 5-question interest quiz: tap an answer below, or simply tell me what you like (for example photography, badminton or volunteering)."
+    },
+    {
+      "id": "R18",
+      "innovation": 5,
+      "message": "I like knitting",
+      "contains": [
+        "interest quiz|clubs to explore|club to explore"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 14.222000000000207,
+      "reply": "Let's find clubs that suit you with a quick 5-question interest quiz: tap an answer below, or simply tell me what you like (for example photography, badminton or volunteering)."
+    },
+    {
+      "id": "R19",
+      "innovation": 5,
+      "message": "I like photography and film, which club suits me?",
+      "contains": [
+        "Film Club",
+        "Photography Society"
+      ],
+      "pass": false,
+      "missing": [
+        "Film Club"
+      ],
+      "unwanted": [],
+      "intent": "sl_recommend",
+      "source": "rules",
+      "ms": 12.161399999999958,
+      "reply": "<b>Recommended clubs for your interests</b><br>See the <a href=\"student-life.html#recommend\">Find My Club</a> section of the Student Life page for photos and more.\n1. Photography Society\nKampar\n20% match\nRecommended because you share interests in: photography\nstudent-life.html#club-CLB-101\nMore on the Student Life page\n2. Sports Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-103\nMore on the Student Life page\n3. Wushu Club\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-104\nMore on the Student Life page\n4. International Friendship Society\nKampar\nTo explore\na club to explore\nstudent-life.html#club-CLB-107\nMore on the Student Life page\n5. UTAR Sungai Long Toastmasters Club\nSungai Long\nTo explore\na club to explore\nstudent-life.html#club-CLB-108\nMore on the Student Life page"
+    },
+    {
+      "id": "R20",
+      "innovation": 5,
+      "message": "Sungai Long clubs for someone who likes dancing",
+      "contains": [
+        "UTAR Sungai Long Dance Club"
+      ],
+      "pass": true,
+      "missing": [],
+      "unwanted": [],
+      "intent": "sl_clubs",
+      "source": "rules",
+      "ms": 12.448700000000372,
+      "reply": "No upcoming events have been announced yet. Events and clubs are shown below.<br>See the <a href=\"student-life.html#clubs\">Clubs & Events</a> section of the Student Life page for photos and more.\nClubs and Societies promotion and recruitment session (January 2024 orientation)\nSungai Long · UTAR Sungai Long Campus\n19 February 2024\nPast event\nScheduled from 19 to 23 February 2024 in the January 2024 orientation programme of the Sungai Long Campus.\nstudent-life.html#evt-EVT-204\nMore on the Student Life page\nClubs and Societies Recruitment Drive 2023\nSungai Long · Multipurpose Hall, UTAR Sungai Long Campus\n4 July 2023\nPast event\nHeld from 4 to 6 July 2023, with 61 clubs and societies present to recruit new members.\nstudent-life.html#evt-EVT-203\nMore on the Student Life page\nUTAR Sungai Long Toastmasters Club\nSungai Long · Public speaking (Toastmasters)\npublic-speaking, leadership, social\nstudent-life.html#club-CLB-108\nMore on the Student Life page\nUTAR Sungai Long Dance Club\nSungai Long · Performing and Creative Group\nperforming, arts, fitness, social\nstudent-life.html#club-CLB-109\nMore on the Student Life page"
+    }
+  ],
+  "prec": [
+    {
+      "id": "P01",
+      "text": "I like photography, film and media",
+      "tags": [
+        "photography",
+        "media",
+        "film"
+      ],
+      "top3": [
+        "CLB-101 Photography Society",
+        "CLB-102 Film Club",
+        "CLB-103 Sports Club (fallback)"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": true
+    },
+    {
+      "id": "P02",
+      "text": "I love badminton and sports tournaments",
+      "tags": [
+        "sports",
+        "tournament",
+        "badminton"
+      ],
+      "top3": [
+        "CLB-103 Sports Club",
+        "CLB-144 Dodgeball Club",
+        "CLB-104 Wushu Club"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P03",
+      "text": "I enjoy martial arts and self defence",
+      "tags": [
+        "martial-arts",
+        "self-defence"
+      ],
+      "top3": [
+        "CLB-149 Aikido Club",
+        "CLB-150 Hapkido Club",
+        "CLB-151 Muay Thai Club"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P04",
+      "text": "I like music, singing and performing on stage",
+      "tags": [
+        "music",
+        "performing"
+      ],
+      "top3": [
+        "CLB-138 Music Club",
+        "CLB-148 24 Festive Drum Club",
+        "CLB-136 Dance Club"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P05",
+      "text": "I like volunteering and community service",
+      "tags": [
+        "volunteer",
+        "service",
+        "community"
+      ],
+      "top3": [
+        "CLB-142 First Aid Society",
+        "CLB-141 Community Service Society",
+        "CLB-110 Agensi Kaunselling dan Pengurusan Kredit (AKPK) Club"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P06",
+      "text": "I like board games, chess and strategy",
+      "tags": [
+        "games",
+        "strategy"
+      ],
+      "top3": [
+        "CLB-125 MathsFun Society",
+        "CLB-143 Board Games Club",
+        "CLB-120 E-Sports and Games Development Club"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P07",
+      "text": "I like esports and online games",
+      "tags": [
+        "games",
+        "esports"
+      ],
+      "top3": [
+        "CLB-120 E-Sports and Games Development Club",
+        "CLB-125 MathsFun Society",
+        "CLB-143 Board Games Club"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P08",
+      "text": "I like cooking, food and different cultures",
+      "tags": [
+        "food",
+        "culture"
+      ],
+      "top3": [
+        "CLB-126 Mindful Peace Tea Society",
+        "CLB-133 World History Club",
+        "CLB-107 International Friendship Society"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P09",
+      "text": "I like hiking, travelling and the outdoors",
+      "tags": [
+        "outdoor"
+      ],
+      "top3": [
+        "CLB-128 Nature and Pet Lovers Society",
+        "CLB-134 Sustainable Development Society",
+        "CLB-145 Traveler's Den"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P10",
+      "text": "I like dancing and fitness",
+      "tags": [
+        "performing",
+        "fitness"
+      ],
+      "top3": [
+        "CLB-136 Dance Club",
+        "CLB-130 Yoga Society",
+        "CLB-122 Indian Cultural and Language Society"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P11",
+      "text": "I like drama, acting and films",
+      "tags": [
+        "drama",
+        "film"
+      ],
+      "top3": [
+        "CLB-102 Film Club",
+        "CLB-137 Drama and Public Speaking Society",
+        "CLB-101 Photography Society (fallback)"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": true
+    },
+    {
+      "id": "P12",
+      "text": "I want to make international friends and learn new cultures",
+      "tags": [
+        "social",
+        "international",
+        "culture"
+      ],
+      "top3": [
+        "CLB-107 International Friendship Society",
+        "CLB-124 Japanese Culture Club",
+        "CLB-129 UTAR China Student Association"
+      ],
+      "hits": 3,
+      "p3": 1,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P13",
+      "text": "I like yoga and keeping fit",
+      "tags": [
+        "fitness"
+      ],
+      "top3": [
+        "CLB-130 Yoga Society",
+        "CLB-144 Dodgeball Club",
+        "CLB-146 Frisbee Club"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P14",
+      "text": "I like art, drawing and crafts",
+      "tags": [
+        "arts"
+      ],
+      "top3": [
+        "CLB-132 Makers Club",
+        "CLB-135 Arts and Crafts Society",
+        "CLB-117 Chinese Language Society"
+      ],
+      "hits": 2,
+      "p3": 0.6666666666666666,
+      "coldStart": false,
+      "fallbackUsed": false
+    },
+    {
+      "id": "P15",
+      "text": "I like public speaking and leadership",
+      "tags": [
+        "public-speaking",
+        "leadership"
+      ],
+      "top3": [
+        "CLB-113 Blockchain Club",
+        "CLB-115 Career Development Club",
+        "CLB-121 Finance and Investment Society"
+      ],
+      "hits": 1,
+      "p3": 0.3333333333333333,
+      "coldStart": false,
+      "fallbackUsed": false
+    }
+  ],
+  "cv": {
+    "accuracy": 0.7236024844720497,
+    "perIntent": [
+      {
+        "intent": "sl_tour",
+        "n": 32,
+        "precision": 0.7027027027027027,
+        "recall": 0.8125,
+        "f1": 0.7536231884057971
+      },
+      {
+        "intent": "sl_facility",
+        "n": 32,
+        "precision": 0.7391304347826086,
+        "recall": 0.53125,
+        "f1": 0.6181818181818182
+      },
+      {
+        "intent": "sl_hostel",
+        "n": 33,
+        "precision": 0.7857142857142857,
+        "recall": 0.6666666666666666,
+        "f1": 0.721311475409836
+      },
+      {
+        "intent": "sl_clubs",
+        "n": 31,
+        "precision": 0.6666666666666666,
+        "recall": 0.6451612903225806,
+        "f1": 0.6557377049180327
+      },
+      {
+        "intent": "sl_intl",
+        "n": 32,
+        "precision": 0.7567567567567568,
+        "recall": 0.875,
+        "f1": 0.8115942028985507
+      },
+      {
+        "intent": "sl_faq_accommodation",
+        "n": 30,
+        "precision": 0.6153846153846154,
+        "recall": 0.8,
+        "f1": 0.6956521739130435
+      },
+      {
+        "intent": "sl_faq_safety",
+        "n": 31,
+        "precision": 0.8076923076923077,
+        "recall": 0.6774193548387096,
+        "f1": 0.7368421052631579
+      },
+      {
+        "intent": "sl_faq_services",
+        "n": 31,
+        "precision": 0.6842105263157895,
+        "recall": 0.8387096774193549,
+        "f1": 0.7536231884057972
+      },
+      {
+        "intent": "sl_recommend",
+        "n": 30,
+        "precision": 0.7941176470588235,
+        "recall": 0.9,
+        "f1": 0.84375
+      },
+      {
+        "intent": "other",
+        "n": 40,
+        "precision": 0.7333333333333333,
+        "recall": 0.55,
+        "f1": 0.6285714285714286
+      }
+    ],
+    "errors": [
+      {
+        "text": "my house was broken into",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "how do I join a club",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "how does the Sungai Long campus look",
+        "intent": "sl_tour",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "hostels near Sungai Long",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "admin fee for hostel",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "I enjoy public speaking",
+        "intent": "sl_recommend",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "what labs are available for IT students",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "scholarship for STPM 3As",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "is there a dance room",
+        "intent": "sl_facility",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "visa application process",
+        "intent": "sl_intl",
+        "predicted": "other"
+      },
+      {
+        "text": "what did UTAR organise recently",
+        "intent": "sl_clubs",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "is the campus safe at night",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "English classes for foreign students",
+        "intent": "sl_intl",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "怎么申请",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "off campus housing prices",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "新生在哪里住",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "I love badminton",
+        "intent": "sl_recommend",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "入学条件是什么",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "where can I find a video tour",
+        "intent": "sl_tour",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "how much should I budget for rent and food",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "boleh saya lihat kampus secara dalam talian",
+        "intent": "sl_tour",
+        "predicted": "sl_faq_safety"
+      },
+      {
+        "text": "asrama murah berhampiran kampus",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "is there a foundation programme",
+        "intent": "other",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "ladies session at the gym",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "let me see the reading corner",
+        "intent": "sl_tour",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "I feel stressed, who can I talk to",
+        "intent": "sl_faq_services",
+        "predicted": "other"
+      },
+      {
+        "text": "room for rent near UTAR Kampar",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "apakah kelab yang ada",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_safety"
+      },
+      {
+        "text": "where can I park my e-bike",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "kemudahan sukan di Kampar",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "which hostels have a shuttle bus",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "help me find a place to live",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "below RM500 please",
+        "intent": "sl_hostel",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "is there a gym on campus",
+        "intent": "sl_facility",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "有哪些社团",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "how to join the university sports team",
+        "intent": "sl_faq_services",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "library opening hours",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "senarai persatuan pelajar",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "there is a fire on campus",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "校园有健身房吗",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "who is DISS",
+        "intent": "sl_intl",
+        "predicted": "other"
+      },
+      {
+        "text": "good morning",
+        "intent": "other",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "有摄影学会吗",
+        "intent": "sl_clubs",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "when is the next intake",
+        "intent": "other",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "金宝附近便宜的宿舍",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "do you accept UEC",
+        "intent": "other",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "any events for new students",
+        "intent": "sl_clubs",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "how to find a roommate",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "is there a hostel with a swimming pool",
+        "intent": "sl_hostel",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "I want to learn self defence",
+        "intent": "sl_recommend",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "what documents do I need to apply",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "difference between computer science and IT",
+        "intent": "other",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "how to apply online",
+        "intent": "other",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "is the gym open on weekends",
+        "intent": "sl_facility",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "what documents do I bring when I arrive",
+        "intent": "sl_intl",
+        "predicted": "other"
+      },
+      {
+        "text": "离校园最近的宿舍",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "学费多少",
+        "intent": "other",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "我的手机不见了",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "landlord wants to advertise a room",
+        "intent": "sl_faq_accommodation",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "rent at Danish House",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "what programmes does FICT offer",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "is there a place to work out",
+        "intent": "sl_facility",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "where is the admission office",
+        "intent": "other",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "奖学金有哪些",
+        "intent": "other",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "photos of the networking lab",
+        "intent": "sl_tour",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "is there vegetarian food on campus",
+        "intent": "sl_faq_services",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "hi there",
+        "intent": "other",
+        "predicted": "sl_clubs"
+      },
+      {
+        "text": "adakah gimnasium di kampus",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "pictures of the hostel rooms",
+        "intent": "sl_tour",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "suspicious person near the library",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "where is the sickbay",
+        "intent": "sl_faq_services",
+        "predicted": "other"
+      },
+      {
+        "text": "perpustakaan buka pukul berapa",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "career prospects for engineering",
+        "intent": "other",
+        "predicted": "sl_facility"
+      },
+      {
+        "text": "a stranger is following me",
+        "intent": "sl_faq_safety",
+        "predicted": "other"
+      },
+      {
+        "text": "when is the next sports carnival",
+        "intent": "sl_clubs",
+        "predicted": "other"
+      },
+      {
+        "text": "你好",
+        "intent": "other",
+        "predicted": "sl_recommend"
+      },
+      {
+        "text": "student insurance",
+        "intent": "sl_faq_services",
+        "predicted": "sl_intl"
+      },
+      {
+        "text": "hostel with wifi and aircon",
+        "intent": "sl_hostel",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "acara akan datang di kampus",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "gym season pass price",
+        "intent": "sl_facility",
+        "predicted": "sl_hostel"
+      },
+      {
+        "text": "haze precautions",
+        "intent": "sl_faq_safety",
+        "predicted": "other"
+      },
+      {
+        "text": "图书馆几点开",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "clubs at Kampar campus",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_services"
+      },
+      {
+        "text": "I got injured during sports",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_tour"
+      },
+      {
+        "text": "how much does the gym cost",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_accommodation"
+      },
+      {
+        "text": "最近有什么校园活动",
+        "intent": "sl_clubs",
+        "predicted": "sl_faq_safety"
+      },
+      {
+        "text": "where do I study late at night",
+        "intent": "sl_facility",
+        "predicted": "sl_faq_safety"
+      },
+      {
+        "text": "yuran pengajian",
+        "intent": "other",
+        "predicted": "sl_faq_safety"
+      },
+      {
+        "text": "saya kehilangan dompet",
+        "intent": "sl_faq_safety",
+        "predicted": "sl_recommend"
+      }
+    ]
+  },
+  "links": {
+    "tours": [
+      {
+        "campus": "Kampar",
+        "url": "https://about.utar.edu.my/virtual-tour/utar-kampar-campus/",
+        "status": "unreachable (TypeError)",
+        "ok": false
+      },
+      {
+        "campus": "Sungai Long",
+        "url": "https://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/",
+        "status": "unreachable (TypeError)",
+        "ok": false
+      }
+    ],
+    "photos": 7,
+    "photosWithFile": 0,
+    "photosLoading": 0
+  }
+}

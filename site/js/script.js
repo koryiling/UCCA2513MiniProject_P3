@@ -28,9 +28,12 @@ function renderLayout() {
     ["fees", "fees.html", t("nav.fees")],
     ["scholarship", "scholarship.html", t("nav.scholarship")],
     ["student-life", "student-life.html", t("nav.life"), [
-      ["student-life.html#campus", t("nav.campus")],
-      ["student-life.html#faculty", t("nav.faculty")],
-      ["student-life.html#facilities", t("nav.facilities")],
+      ["student-life.html#campus", t("nav.sl.tour")],
+      ["student-life.html#facilities", t("nav.sl.facilities")],
+      ["student-life.html#clubs", t("nav.sl.clubs")],
+      ["student-life.html#international", t("nav.sl.intl")],
+      ["student-life.html#faqs", t("nav.sl.faq")],
+      ["student-life.html#recommend", t("nav.sl.recommend")],
     ]],
   ];
 
@@ -130,15 +133,75 @@ function toast(text) {
 // Start the backend with "npm start" and open http://localhost:3000.
 // history: earlier turns [{ role: "user" | "assistant", content: "plain text" }]
 // The current page name is sent too, so the assistant knows what "this page" means.
-async function askServer(message, lang, history) {
+// guided: the state of a guided-question button the student tapped (sent back as it came from the server), or null
+async function askServer(message, lang, history, guided = null) {
   const page = location.pathname.split("/").pop() || "index.html";
   const res = await fetch("/api/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ message, lang, history, page }),
+    // campus: the campus chosen on the page (the Student Life tabs set window.chatCampus), used when a question names none
+    body: JSON.stringify({ message, lang, history, page, ...(guided ? { guided } : {}), ...(window.chatCampus ? { campus: window.chatCampus } : {}) }),
   });
   if (!res.ok) throw new Error("HTTP " + res.status);
   return res.json();
+}
+
+// ---------- Rich answers: cards, photo galleries, follow-up buttons (sent by modules that have them) ----------
+// Every value from the server is escaped here; links may only go to web addresses or pages of this website.
+const chatSafeHref = url => (/^https?:\/\/\S+$/i.test(url) || /^[\w-]+\.html(#[\w-]+)?$/.test(url) ? url : null);
+const chatSafeImg = url => (/^https:\/\/\S+$/i.test(url) || /^images\/[\w./-]+$/.test(url) && !url.includes("..") ? url : null);
+
+function chatLink(link, cls) {
+  const href = link && chatSafeHref(link.href);
+  if (!href) return "";
+  const ext = /^https?:/i.test(href) ? ' target="_blank" rel="noopener"' : "";
+  return `<a class="${cls}" href="${escapeHtml(href)}"${ext}>${escapeHtml(link.label || href)}${ext ? " ↗" : ""}</a>`;
+}
+
+function chatCardHtml(c) {
+  const img = c.image && chatSafeImg(c.image.url);
+  // a card about one record on this website: its title opens that record too
+  const own = c.link && /^[\w-]+\.html#[\w-]+$/.test(c.link.href || "") ? c.link.href : null;
+  const title = escapeHtml(c.title || "");
+  return `<div class="chat-card">
+    ${img ? `<img src="${escapeHtml(img)}" alt="${escapeHtml(c.image.alt || "")}" loading="lazy">` : ""}
+    <div class="chat-card-body">
+      ${c.badge ? `<span class="chat-badge">${escapeHtml(c.badge)}</span>` : ""}
+      <b>${own ? `<a class="chat-card-title" href="${escapeHtml(own)}">${title}</a>` : title}</b>
+      ${c.subtitle ? `<span class="chat-card-sub">${escapeHtml(c.subtitle)}</span>` : ""}
+      ${(c.lines || []).map(l => `<span class="chat-card-line">${escapeHtml(l)}</span>`).join("")}
+      ${chatLink(c.link, "chat-card-link")}
+    </div></div>`;
+}
+
+// A photo gallery card: one photo at a time with ‹ › buttons, its caption and credit, and the tour button
+function chatGallery(c) {
+  const el = document.createElement("div");
+  el.className = "chat-card chat-gallery";
+  const photos = (c.photos || []).filter(p => chatSafeImg(p.url));
+  let i = 0;
+  const draw = () => {
+    const p = photos[i];
+    const credit = p?.credit ? `<span class="chat-credit">${t("chat.photo")}: ${chatSafeHref(p.creditUrl || "")
+      ? `<a href="${escapeHtml(p.creditUrl)}" target="_blank" rel="noopener">${escapeHtml(p.credit)}</a>` : escapeHtml(p.credit)}</span>` : "";
+    el.innerHTML = `${p ? `<div class="chat-gal-frame"><img src="${escapeHtml(p.url)}" alt="${escapeHtml(p.caption || "")}">
+        ${photos.length > 1 ? `<button type="button" class="chat-gal-nav prev" data-step="-1" aria-label="${escapeHtml(t("chat.prev"))}">‹</button>
+        <button type="button" class="chat-gal-nav next" data-step="1" aria-label="${escapeHtml(t("chat.next"))}">›</button>
+        <span class="chat-gal-count">${i + 1} / ${photos.length}</span>` : ""}</div>` : ""}
+      <div class="chat-card-body">
+        ${c.subtitle ? `<span class="chat-badge">${escapeHtml(c.subtitle)}</span>` : ""}
+        <b>${escapeHtml(c.title || "")}</b>
+        ${p ? `<span class="chat-card-line">${escapeHtml(p.caption || "")}</span>${credit}` : ""}
+        ${chatLink(c.link, "chat-card-link chat-card-btn")}
+      </div>`;
+    el.querySelectorAll("[data-step]").forEach(b => b.addEventListener("click", () => {
+      i = (i + Number(b.dataset.step) + photos.length) % photos.length;
+      draw();
+      el.querySelector(`[data-step="${b.dataset.step}"]`)?.focus();
+    }));
+  };
+  draw();
+  return el;
 }
 
 function renderChat() {
@@ -152,6 +215,7 @@ function renderChat() {
           <strong>${t("chat.title")}</strong>
           <span class="status"><i></i>${t("chat.online")}</span>
         </div>
+        <button class="chat-new" type="button" title="${escapeHtml(t("chat.new"))}" aria-label="${escapeHtml(t("chat.new"))}">↺</button>
         <button class="chat-close" aria-label="Close chat">✕</button>
       </div>
       <div class="chat-body" id="chatBody" aria-live="polite"></div>
@@ -168,6 +232,16 @@ function renderChat() {
   const body = document.getElementById("chatBody");
   const input = document.getElementById("chatInput");
 
+  // The conversation is kept in this browser tab (sessionStorage), so it continues on the next page and is
+  // gone when the tab is closed. items: what is shown; history: what is sent to the server for follow-up questions.
+  const STORE = "uaa_chat";
+  let state = { items: [], history: [], open: false };
+  try { state = { ...state, ...JSON.parse(sessionStorage.getItem(STORE) || "{}") }; } catch { /* no storage */ }
+  const save = () => {
+    state.items = state.items.slice(-30);
+    try { sessionStorage.setItem(STORE, JSON.stringify(state)); } catch { /* no storage or full */ }
+  };
+
   const show = el => { body.appendChild(el); body.scrollTop = body.scrollHeight; return el; };
   const add = (html, who) => {
     const div = document.createElement("div");
@@ -175,46 +249,160 @@ function renderChat() {
     if (who === "user") div.textContent = html; else div.innerHTML = html;
     return show(div);
   };
-
-  // Suggested questions sit under the welcome message and disappear after the first question.
-  let quickReplies = null;
-  const history = []; // conversation so far, sent to the AI so it can answer follow-up questions
-  const ask = async q => {
-    q = q.trim();
-    if (!q) return;
-    if (quickReplies) { quickReplies.remove(); quickReplies = null; }
-    add(q, "user");
-    const typing = add('<span class="typing"><i></i><i></i><i></i></span>', "bot");
-    typing.classList.add("is-typing");
-    let answer;
-    try {
-      const data = await askServer(q, lang, history);
-      answer = data.reply;
-      history.push({ role: "user", content: q }, { role: "assistant", content: data.text });
-      history.splice(0, Math.max(0, history.length - 10)); // keep the last 5 questions and answers
-    } catch {
-      answer = t("chat.offline");
+  // Buttons under the latest answer. Only the latest set is shown. next: { title, list: [{ label, send, guided, skip }],
+  // choice } where choice (a guided question from the server, e.g. "Single or double room?") is drawn as a question box
+  // with its step ("Step 1 of 3") and progress bar; otherwise the buttons are plain suggestions.
+  let chips = null;
+  const clearChips = () => { if (chips) { chips.remove(); chips = null; } };
+  const showChips = next => {
+    clearChips();
+    if (!next?.list?.length) return;
+    const c = next.choice;
+    const asQuestion = Boolean(c?.primary);
+    chips = document.createElement("div");
+    chips.className = asQuestion ? `chat-choice${c.layout === "list" ? " is-list" : ""}` : "quick-replies";
+    if (asQuestion) {
+      chips.setAttribute("role", "group");
+      chips.setAttribute("aria-label", c.question || "");
+      chips.innerHTML = (c.stepLabel ? `<div class="chat-choice-step"><span>${escapeHtml(c.stepLabel)}</span>
+          <span class="chat-progress" aria-hidden="true"><i style="width:${Math.round(100 * (c.step - 1) / c.total)}%"></i></span></div>` : "") +
+        `<p class="chat-choice-q">${escapeHtml(c.question || "")}</p>`;
+    } else {
+      chips.innerHTML = next.title ? `<p>${escapeHtml(next.title)}</p>` : "";
     }
-    typing.remove();
-    add(answer, "bot");
+    const holder = asQuestion ? document.createElement("div") : chips;
+    if (asQuestion) { holder.className = "chat-choice-options"; chips.appendChild(holder); }
+    next.list.forEach(s => {
+      const b = document.createElement("button");
+      b.className = asQuestion ? `chat-option${s.skip ? " skip" : ""}` : "chip";
+      b.type = "button";
+      b.textContent = s.label;
+      // how many hostels or facilities this choice leaves, e.g. "Below RM500 (3)"
+      if (Number.isInteger(s.count)) {
+        const n = document.createElement("span");
+        n.className = "chat-count";
+        n.textContent = s.count;
+        n.setAttribute("aria-label", `(${s.count})`);
+        b.appendChild(n);
+      }
+      b.addEventListener("click", () => ask(s.send, s.guided || null));
+      holder.appendChild(b);
+    });
+    show(chips);
+  };
+  const pageQuestions = () => {
+    // Each page has its own suggested questions (see "chat.q.<page>" in i18n.js); FAQ uses the home ones.
+    const qs = t(`chat.q.${document.body.dataset.page}`);
+    return (Array.isArray(qs) ? qs : t("chat.q.home")).map(q => ({ label: q, send: q }));
   };
 
-  add(t("chat.welcome"), "bot");
-  quickReplies = document.createElement("div");
-  quickReplies.className = "quick-replies";
-  quickReplies.innerHTML = `<p>${t("chat.suggested")}</p>`;
-  // Each page has its own suggested questions (see "chat.q.<page>" in i18n.js); FAQ uses the home ones.
-  const pageQuestions = t(`chat.q.${document.body.dataset.page}`);
-  const suggestions = Array.isArray(pageQuestions) ? pageQuestions : t("chat.q.home");
-  suggestions.forEach(question => {
-    const b = document.createElement("button");
-    b.className = "chip";
-    b.type = "button";
-    b.textContent = question;
-    b.addEventListener("click", () => ask(question));
-    quickReplies.appendChild(b);
+  // 👍/👎 under an answer; after 👎, three reasons to choose from (saved in chat_logs for the administrator)
+  const feedbackRow = item => {
+    const row = document.createElement("div");
+    row.className = "chat-feedback";
+    const send = async (value, reason) => {
+      item.rated = value;
+      save();
+      try {
+        await fetch("/api/chat/feedback", { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ logId: item.logId, value, reason }) });
+      } catch { /* offline: the rating is only lost */ }
+    };
+    const draw = () => {
+      if (item.rated === 1 || item.reasonSent) { row.innerHTML = `<span>${t("chat.thanks")}</span>`; return; }
+      if (item.rated === -1) {
+        row.innerHTML = `<span>${t("chat.why")}</span>` + ["wrong", "not_asked", "missing"]
+          .map(r => `<button type="button" class="chip" data-reason="${r}">${t("chat.reason." + r)}</button>`).join("");
+        row.querySelectorAll("[data-reason]").forEach(b => b.addEventListener("click", () => {
+          item.reasonSent = true;
+          send(-1, b.dataset.reason);
+          draw();
+        }));
+        return;
+      }
+      row.innerHTML = `<span>${t("chat.helpful")}</span>
+        <button type="button" class="chat-rate" data-v="1" aria-label="${escapeHtml(t("chat.yes"))}">👍</button>
+        <button type="button" class="chat-rate" data-v="-1" aria-label="${escapeHtml(t("chat.no"))}">👎</button>`;
+      row.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => { send(Number(b.dataset.v)); draw(); }));
+    };
+    draw();
+    return row;
+  };
+
+  // Draw one bot answer with its cards and feedback buttons
+  const showAnswer = item => {
+    const msg = add(item.html, "bot");
+    const cards = item.cards || [];
+    if (cards.length) {
+      const row = document.createElement("div");
+      row.className = "chat-cards";
+      for (const c of cards) {
+        if (c.type === "gallery") row.appendChild(chatGallery(c));
+        else row.insertAdjacentHTML("beforeend", chatCardHtml(c));
+      }
+      show(row);
+    }
+    if (item.logId) show(feedbackRow(item));
+    return msg;
+  };
+
+  // q: the question (typed, or the label of a tapped button); guided: the state of a tapped guided-question button
+  const ask = async (q, guided = null) => {
+    q = q.trim();
+    if (!q) return;
+    clearChips();
+    const asked = add(q, "user");
+    state.items.push({ who: "user", text: q });
+    save();
+    const typing = add('<span class="typing"><i></i><i></i><i></i></span>', "bot");
+    typing.classList.add("is-typing");
+    let data = null;
+    try {
+      data = await askServer(q, lang, state.history, guided);
+      state.history.push({ role: "user", content: q }, { role: "assistant", content: data.text });
+      state.history.splice(0, Math.max(0, state.history.length - 10)); // keep the last 5 questions and answers
+    } catch {
+      data = null;
+    }
+    typing.remove();
+    const item = data
+      ? { who: "bot", html: data.reply, cards: data.cards || [], logId: data.logId || null }
+      : { who: "bot", html: t("chat.offline") };
+    state.items.push(item);
+    showAnswer(item);
+    // what to ask next: a guided question (with answer buttons) first, then the module's follow-up suggestions;
+    // when the assistant did not understand, the page's suggested questions again
+    const next = data?.choice?.options?.length ? { title: data.choice.question, list: data.choice.options, choice: data.choice }
+      : data?.suggestions?.length ? { title: t("chat.next.q"), list: data.suggestions }
+      : data?.intent === "fallback" ? { title: t("chat.suggested"), list: pageQuestions() } : null;
+    showChips(next);
+    state.chipsData = next; // shown again when the chat is opened on another page
+    save();
+    // start the view at the question just asked, so a long answer with cards is read from its top
+    // (scrolling to the very bottom would show only the new buttons, which can look like nothing happened)
+    body.scrollTop += asked.getBoundingClientRect().top - body.getBoundingClientRect().top - 8;
+  };
+
+  // Start: the welcome message, then the saved conversation of this tab (if any), or the page's suggested questions
+  const start = () => {
+    body.innerHTML = "";
+    chips = null;
+    add(t("chat.welcome"), "bot");
+    for (const item of state.items) {
+      if (item.who === "user") add(item.text, "user");
+      else showAnswer(item);
+    }
+    if (!state.items.length) showChips({ title: t("chat.suggested"), list: pageQuestions() });
+    else if (state.chipsData) showChips(state.chipsData);
+  };
+  start();
+
+  chat.querySelector(".chat-new").addEventListener("click", () => {
+    state = { items: [], history: [], open: true };
+    save();
+    start();
+    input.focus();
   });
-  show(quickReplies);
 
   document.getElementById("chatForm").addEventListener("submit", e => {
     e.preventDefault();
@@ -228,8 +416,12 @@ function renderChat() {
     fab.classList.toggle("open", isOpen);
     fab.textContent = isOpen ? "✕" : "💬";
     fab.setAttribute("aria-label", isOpen ? "Close chat" : "Open chat");
-    if (isOpen) input.focus();
+    state.open = isOpen;
+    save();
+    if (isOpen) { input.focus(); body.scrollTop = body.scrollHeight; }
   };
+  // the chat stays open when the student moves to another page with it open
+  if (state.open) setOpen(true);
   document.querySelectorAll("[data-open-chat]").forEach(btn =>
     btn.addEventListener("click", () => setOpen(!chat.classList.contains("open")))
   );
