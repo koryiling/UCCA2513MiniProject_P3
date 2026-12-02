@@ -163,7 +163,7 @@ function buildAliases(programmes) {
   for (const p of programmes) {
     const names = [shortName(p.name), p.name.toLowerCase(), ...(EXTRA_ALIASES[p.name] || [])];
     for (const alias of new Set(names)) {
-      if (alias.length < 4) continue;
+      if (alias.length < (/^[\x00-\x7f]+$/.test(alias) ? 4 : 2)) continue; // short English abbreviations are too ambiguous; Chinese names such as 会计 are fine
       if (seen.has(alias) && !(EXTRA_ALIASES[p.name] || []).includes(alias)) continue;
       seen.set(alias, p);
     }
@@ -191,7 +191,7 @@ function parseCountA(text) {
 }
 
 function parseCgpa(text) {
-  const m = text.match(/\b(?:c?gpa|pngk)\b[^\d]{0,8}([0-4](?:\.\d{1,4})?)/i) || text.match(/\b([0-4]\.\d{1,4})\s*(?:c?gpa|pngk)\b/i);
+  const m = text.match(/\b(?:c?gpa|pngk)\b[^\d]{0,20}([0-4](?:\.\d{1,4})?)/i) || text.match(/\b([0-4]\.\d{1,4})\s*(?:c?gpa|pngk)\b/i);
   return m ? Number(m[1]) : null;
 }
 
@@ -290,13 +290,13 @@ async function publicData() {
 
 // ---------- Chatbot ----------
 
-const MONEY_WORDS = /\b(fees?|costs?|price|tuition|how much|afford|cheap|expensive|scholarships?|waiver|discount|loan|ptptn|sst|yuran|kos|biasiswa|berapa|pinjaman)\b|学费|费用|多少钱|奖学金|贷款|免学费/i;
+const MONEY_WORDS = /\b(fees?|costs?|price|tuition|how much|afford|cheap|cheaper|cheapest|expensive|scholarships?|waiver|discount|loan|ptptn|sst|yuran|kos|biasiswa|berapa|pinjaman)\b|学费|费用|多少钱|奖学金|贷款|免学费/i;
 const FINANCE_INTENTS = ["fees", "scholarship"];
 
 const rm = n => "RM" + Math.round(Number(n)).toLocaleString("en-MY");
 
 const SCHOLARSHIP_WORDS = /scholarship|waiver|top achiever|biasiswa|奖学金|免学费/i;
-const COST_WORDS = /\b(fees?|costs?|price|tuition|how much|afford|cheap|expensive|yuran|kos|berapa)\b|学费|费用|多少钱/i;
+const COST_WORDS = /\b(fees?|costs?|price|tuition|how much|afford|cheap|cheaper|cheapest|expensive|yuran|kos|berapa)\b|学费|费用|多少钱/i;
 // "how about 3As?" (no qualification named): read the number for the qualification from earlier in the chat
 function valueFor(qualification, text) {
   return COUNT_A_QUALS.includes(qualification) ? parseCountA(text) : parseCgpa(text);

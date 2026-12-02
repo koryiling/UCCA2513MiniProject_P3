@@ -250,3 +250,10 @@ test("rule reply: SPM tiers are explained as Foundation scholarships", () => {
   assert.equal(r.estimates[0].waiver, 0);
   assert.match(finance.ruleReply(r, "en"), /Foundation programme/);
 });
+
+test("evaluation fixes: 'cheaper' questions, short Chinese names, CGPA a few words after PNGK", () => {
+  assert.equal(finance.chatResult(data, "Which is cheaper, software engineering or computer science?").estimates.length, 2);
+  assert.equal(finance.chatResult(data, "我是国际学生，会计学费多少？").estimates[0].programme, "Bachelor of Accounting (Honours)");
+  assert.equal(finance.chatResult(data, "心理学的学费是多少？").estimates[0].programme, "Bachelor of Social Science (Honours) Psychology");
+  assert.equal(finance.chatResult(data, "PNGK asasi saya 3.85, biasiswa?").match.waiver, 50);
+});
