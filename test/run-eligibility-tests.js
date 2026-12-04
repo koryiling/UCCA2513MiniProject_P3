@@ -3,7 +3,7 @@
 // and compares each result with the expected answer, like marking an exam paper with an answer key.
 //
 // Needs MySQL running with the data loaded (npm run db:setup); the website itself does not need to be running.
-// Writes the results to test/results/eligibility-test-results.md (a table for the report) and .csv.
+// Writes the results to test/results/eligibility-test-results.md (a table for the report).
 const fs = require("fs");
 const path = require("path");
 const eligibility = require("../server/eligibility");
@@ -98,16 +98,7 @@ async function main() {
     "",
   ].join("\n");
   fs.writeFileSync(path.join(RESULTS_DIR, "eligibility-test-results.md"), md);
-  const csvCell = s => `"${String(s).replace(/"/g, '""')}"`;
-  const csv = [
-    ["ID", "Test student", "Programme", "Qualification", "Expected", "Actual", "Result", "Rule tested", "Time (ms)"].map(csvCell).join(","),
-    ...rows.map(r => [r.id, r.student, r.programme, r.input.qualification.toUpperCase(),
-      r.expected.verdict + (r.expected.foundation ? `; Foundation: ${r.expected.foundation}` : ""),
-      r.actual, r.pass ? "Pass" : "Fail", r.rule, r.ms.toFixed(1)].map(csvCell).join(",")),
-  ].join("\r\n");
-  // BOM so that Excel opens the file as UTF-8
-  fs.writeFileSync(path.join(RESULTS_DIR, "eligibility-test-results.csv"), "﻿" + csv);
-  console.log(`Saved: test/results/eligibility-test-results.md and .csv\n`);
+  console.log(`Saved: test/results/eligibility-test-results.md\n`);
 
   await pool.end();
   process.exitCode = passed === rows.length ? 0 : 1;

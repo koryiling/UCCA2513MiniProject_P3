@@ -113,7 +113,7 @@ and compares each result with the expected answer, which was worked out by hand 
 Minimum Entry Requirements. MySQL must be running (the website does not need to be).
 
 - The console shows PASS / FAIL for each student and the total, e.g. `30 / 30 passed (100.0%)`.
-- A results table for the report is saved to `test/results/eligibility-test-results.md` and `.csv` (not uploaded to GitHub).
+- A results table for the report is saved to `test/results/eligibility-test-results.md` (not uploaded to GitHub).
 - To add a test student, copy one entry in `eligibility-cases.json` and change the input and the expected result.
 
 ## How the chatbot works
