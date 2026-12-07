@@ -128,7 +128,7 @@ and the chatbot understands "Sungai Long" / "Kampar" (and keeps the campus from 
   (322 labelled questions) and the module's FAQ text. The chatbot asks it only when no specific keyword matches. Add real student
   questions to the JSON file to improve it.
 - **Evaluation:** `eval/chat-cases.json` (100 questions with the facts each answer must show), `eval/precision-profiles.json`,
-  `eval/run-eval.js` (`npm run eval`). Latest results: `eval/results.md`. Report notes: `docs/report-revision-notes.md`.
+  `eval/run-eval.js` (`npm run eval`). Latest results: `eval/results.md`.
 - **Page code and text:** `site/js/studentlife-tools.js`, `site/js/i18n-studentlife.js`.
 - **Tests:** `test/studentlife.test.js` (no database needed): the report's Jaccard example, ranking, interest extraction, filters, SQL parameters, answers, admin checks.
 - Running `npm run db:setup` again drops and rebuilds the `sl_*` tables from `studentlife.sql` (this is also how the schema is upgraded), so changes made in the

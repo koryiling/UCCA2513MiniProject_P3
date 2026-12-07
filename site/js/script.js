@@ -234,9 +234,13 @@ function renderChat() {
 
   // The conversation is kept in this browser tab (sessionStorage), so it continues on the next page and is
   // gone when the tab is closed. items: what is shown; history: what is sent to the server for follow-up questions.
+  // Reloading the page (F5 or Ctrl+F5) starts a new conversation.
   const STORE = "uaa_chat";
   let state = { items: [], history: [], open: false };
-  try { state = { ...state, ...JSON.parse(sessionStorage.getItem(STORE) || "{}") }; } catch { /* no storage */ }
+  try {
+    if (performance.getEntriesByType("navigation")[0]?.type === "reload") sessionStorage.removeItem(STORE);
+    state = { ...state, ...JSON.parse(sessionStorage.getItem(STORE) || "{}") };
+  } catch { /* no storage */ }
   const save = () => {
     state.items = state.items.slice(-30);
     try { sessionStorage.setItem(STORE, JSON.stringify(state)); } catch { /* no storage or full */ }
