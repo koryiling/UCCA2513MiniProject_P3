@@ -33,10 +33,12 @@ function slUnavailable(root) {
   root.innerHTML = `<p class="tip">${t("sl.unavailable")}</p>`;
 }
 
-// ---------- Campus choice: one choice for the whole page (remembered in this browser) ----------
+// ---------- Campus choice: one choice for the whole page (remembered in this browser until the page is reloaded) ----------
 // Tabs in the sticky bar (Kampar | Sungai Long | Both campuses). The chosen campus also goes to the chat window
 // (window.chatCampus), so a question asked on this page is answered for that campus unless it names another one.
 function slRenderCampusPick(box) {
+  // Reloading the page (F5 or Ctrl+F5) starts again with no campus chosen, like the chat (script.js)
+  try { if (performance.getEntriesByType("navigation")[0]?.type === "reload") localStorage.removeItem("uaa_sl_campus"); } catch { /* no storage */ }
   try { slCampus = ["Kampar", "Sungai Long"].includes(localStorage.getItem("uaa_sl_campus")) ? localStorage.getItem("uaa_sl_campus") : ""; } catch { /* no storage */ }
   const campuses = SL.campuses || ["Kampar", "Sungai Long"];
   const options = [...campuses.map(c => [c, t("sl.campus." + c)]), ["", t("sl.campus.all")]];
