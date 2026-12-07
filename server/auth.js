@@ -136,4 +136,4 @@ router.post("/logout", async (req, res, next) => {
 // The logged-in student, or 401
 router.get("/me", requireUser, (req, res) => res.json({ user: publicUser(req.user) }));
 
-module.exports = { router, loadUser, requireUser };
+module.exports = { router, loadUser, requireUser, hashPassword, checkPassword, readCookie, sha256 }; // the last four are also used by admin.js

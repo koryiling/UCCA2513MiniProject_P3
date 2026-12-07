@@ -18,6 +18,7 @@ A website and AI chatbot (with a rule-based backup) that helps students find UTA
    GRANT ALL PRIVILEGES ON utar_admission.* TO 'utar_app'@'localhost';
    ```
 3. **Create your settings file.** Copy `server/.env.example` to `server/.env` and set `DB_PASSWORD` to the password above.
+   To use the Student Life admin page, also set `ADMIN_USERNAME` and `ADMIN_PASSWORD`.
    `server/.env` is not uploaded to GitHub, so never put your password in `.env.example`.
 4. **Install packages:** `npm install`
 5. **Create the tables and load the chatbot data:** `npm run db:setup`
@@ -30,9 +31,10 @@ A website and AI chatbot (with a rule-based backup) that helps students find UTA
 | `npm start` | Runs the website and API at http://localhost:3000 (chatbot works) |
 | `npm run db:setup` | Creates the tables and reloads the chatbot data (safe to run again) |
 | `npm run dev` | Frontend preview with Vite; chat requests go to the backend, so run `npm start` too |
-| `npm test` | Runs all automated tests (fees and scholarships, then eligibility) |
+| `npm test` | Runs all automated tests (fees and scholarships, student life, then eligibility) |
 | `npm run test:finance` | Tests for the fees and scholarship logic (no database needed) |
 | `npm run test:eligibility` | Checks 30 test students against their expected eligibility results (needs MySQL) |
+| `npm run eval` | Evaluates the Student Life module against the running website (`npm start` first): 100 chatbot questions, Precision@3, intent classifier, tour links. Writes `eval/results.md` |
 
 ## Project structure
 
@@ -42,7 +44,8 @@ site/        Website pages, CSS, JavaScript, images
 server/      Node.js backend (server.js, db.js, chatbot.js, ai.js, setup-db.js, ai-instructions.md)
 knowledge/   UTAR information files the AI reads
 database/    schema.sql (tables), seed.sql (chatbot), programmes.sql (entry requirements), application.sql (checklist items, journey steps, intake dates),
-             finance.sql (programme fees, scholarship tiers, other scholarships)
+             finance.sql (programme fees, scholarship tiers, other scholarships),
+             studentlife.sql (facilities, hostels, tours, photos, clubs, events, FAQs, interest quiz, admin accounts, chatbot intents 101-109)
 test/        Automated tests (npm test)
 ```
 
@@ -83,8 +86,64 @@ and the chatbot asks for anything missing (qualification, number of As or CGPA, 
 - **Pages:** `fees.html` (fee table of all 76 programmes) and `scholarship.html` (Top Achievers tiers, other scholarships and aid)
   are reference pages with example questions that open the chatbot. They use `GET /api/finance-data`, `site/js/finance-tools.js`
   and `site/js/i18n-finance.js`.
-- **Tests:** `test/finance.test.js`, 31 tests including multi-message conversations (`npm run test:finance`, no database needed).
+- **Tests:** `test/finance.test.js`, 31 tests including multi-message conversations (`npm test`, no database needed).
 - Every figure shows its official source and last checked date. All amounts are estimates; nothing the student enters is saved.
+
+## Campus Facilities & Student Life (Module 4)
+
+`student-life.html` covers **UTAR Kampar and Sungai Long campuses** in English, Chinese and Malay. A campus choice at the top of the page filters every section,
+and the chatbot understands "Sungai Long" / "Kampar" (and keeps the campus from earlier messages). Everything on the page and in the chatbot comes from MySQL.
+
+| Section | What it does | Code |
+|---|---|---|
+| Virtual tour & photos | General 360Â° tour link; a facility without its own tour falls back to it; captioned photo carousel (a placeholder shows until `image_url` is filled in) | `sl_tours`, `sl_photos` |
+| Facilities & hostels | Filter by type, room type, monthly rent, distance and name. Every value is a bound SQL parameter (`buildFacilityQuery`); hostels are listed cheapest first | `sl_facilities`, `sl_hostel_rooms` |
+| Clubs & events | Upcoming events (date >= today, soonest first), clubs, recent past events | `sl_clubs`, `sl_events` |
+| International support | DISS visa, EMGS, airport pickup and Buddy Programme FAQs | `sl_faqs` |
+| Accommodation & safety FAQ | Keyword search: stopwords removed, MySQL FULLTEXT, then a three-language word match. A weak match offers UTAR contact details instead of guessing | `sl_faqs` |
+| Find my club | Interest quiz (5 questions) or chat text -> interest tags -> **Jaccard similarity**, threshold 0.20, top 5 with a bounded min-heap, explanation for each result, popular-clubs fallback | `sl_quiz_*`, `sl_interest_synonyms` |
+
+- **Logic:** `server/studentlife.js`. API: `GET /api/studentlife-data`, `GET /api/studentlife/facilities`, `GET /api/studentlife/faq`,
+  `POST /api/studentlife/recommend`. The chatbot calls `studentlife.forChat()` with the message and the earlier messages, so a follow-up
+  such as "below RM500" after "single room hostel" keeps both filters. The facts go to the AI; the rule-based reply (`ruleReply`) shows the same data.
+- **Data:** `database/studentlife.sql` (tables, data, chatbot intents 101-109). Every record names its official UTAR source (`source_url`) and the date it was
+  checked (`last_checked`); nothing is invented. Kampar facilities, hostels, tour, clubs CLB-101..103, events EVT-201/202 and the first FAQs come from the
+  Assignment 2 report; the Sungai Long records (library, gymnasium, sports arrangements, DSA accommodation listing, DSS hotline, counselling, clubs and events)
+  and the extra Kampar clubs and services FAQs were added from UTAR's own pages and news. Where UTAR does not publish a detail (hostel distance, library seat
+  counts) it stays empty and the site says "not published".
+  **Kampar (updated 26 Nov 2026):** all 71 clubs of the DSA Kampar Clubs & Societies List, the 11 hostels of the DSA Accommodation Listing
+  (with their distance to campus; the rent is kept as listed "per pax" in `rent_note`, so these hostels match distance filters but not
+  monthly-rent or room-type filters), the Main Library hours and Reading Corner seats, the gym rates, 2025-2026 DSA events, and FAQs on
+  DSS contacts, lost items, first aid, scams, counselling, buses, bike share, food, disability support, sports teams, KTM forms and
+  international arrival (eVAL, visa, KLIA meeting point, medical screening, work, Student Pass renewal).
+  The 12 FICT laboratories (Block N) come from the FICT Lab Facilities page and each lab's page.
+  **Not complete yet:** laboratories of other faculties, the Sungai Long club list, photos, and upcoming events (none were published
+  on 26 Nov 2026). Add them on the admin page, with their source.
+  Photos are not added yet: put image files in `site/images/life/` and set `image_url` (admin page or SQL), e.g. `images/life/library.jpg`.
+  **360Â° photos:** tick "360Â° panorama" on a photo (admin page, or `is_360 = 1`) and its `image_url` is shown in an interactive viewer (Pannellum, loaded from cdnjs
+  only when needed) where the student drags to look around. The image must be an equirectangular panorama (a 2:1 picture, e.g. 6000x3000). Make one with a phone
+  (Google Street View app / "Photo Sphere") or a 360Â° camera, export the JPG, and save it as `site/images/life/<name>-360.jpg`. The official tours (Kampar: https://about.utar.edu.my/virtual-tour/utar-kampar-campus/, Sungai Long: https://about.utar.edu.my/virtual-tour/utar-sungai-long-campus/)
+  can also be shown inside the page ("Show the tour on this page"); if UTAR's site does not allow framing, the "open in new tab" link beside it still works.
+- **Intent classifier:** `server/intent-classifier.js` (naive Bayes) is trained at start-up on `database/sl-intent-utterances.json`
+  (322 labelled questions) and the module's FAQ text. The chatbot asks it only when no specific keyword matches. Add real student
+  questions to the JSON file to improve it.
+- **Evaluation:** `eval/chat-cases.json` (100 questions with the facts each answer must show), `eval/precision-profiles.json`,
+  `eval/run-eval.js` (`npm run eval`). Latest results: `eval/results.md`. Report notes: `docs/report-revision-notes.md`.
+- **Page code and text:** `site/js/studentlife-tools.js`, `site/js/i18n-studentlife.js`.
+- **Tests:** `test/studentlife.test.js` (no database needed): the report's Jaccard example, ranking, interest extraction, filters, SQL parameters, answers, admin checks.
+- Running `npm run db:setup` again drops and rebuilds the `sl_*` tables from `studentlife.sql` (this is also how the schema is upgraded), so changes made in the
+  admin page are replaced. Copy them into the SQL file first. Administrator accounts are kept.
+
+### Administrator page (`admin.html`)
+
+Campus administrators add, edit and delete facilities, hostel rooms, tours, photos, clubs, events and FAQs; changes show on the site and in the chatbot at once.
+This login is **separate from student accounts** (tables `admins`, `admin_sessions`, cookie `uaa_admin`, `server/admin.js`).
+
+1. In `server/.env` set `ADMIN_USERNAME` and `ADMIN_PASSWORD` (at least 8 characters).
+2. Run `npm run db:setup` (creates the account, or changes its password), then open <http://localhost:3000/admin.html>.
+
+Passwords are salted scrypt hashes, sessions last 8 hours, 5 wrong passwords lock that address for 15 minutes, and every change runs in a MySQL transaction.
+The page is not linked from the website menu.
 
 ## Accounts and application tools
 
@@ -105,16 +164,6 @@ Only the Application section needs an account.
 - `application.html` shows a "My progress" summary (`GET /api/app/dashboard`).
 - Checklist items, journey steps and intake dates are in `database/application.sql`; their text is in `site/js/i18n-app.js`.
 - The tools are the student's own records and are not connected to UTAR's official application system.
-
-## Automatic eligibility test
-
-`npm run test:eligibility` (also part of `npm test`) runs the 30 test students in `test/eligibility-cases.json` through the Smart Eligibility Checker
-and compares each result with the expected answer, which was worked out by hand from UTAR's official
-Minimum Entry Requirements. MySQL must be running (the website does not need to be).
-
-- The console shows PASS / FAIL for each student and the total, e.g. `30 / 30 passed (100.0%)`.
-- A results table for the report is saved to `test/results/eligibility-test-results.md` (not uploaded to GitHub).
-- To add a test student, copy one entry in `eligibility-cases.json` and change the input and the expected result.
 
 ## How the chatbot works
 
@@ -149,3 +198,13 @@ Questions the rule-based backup could not match are saved with `intent_code = 'f
 ```sql
 SELECT user_message, lang, source, created_at FROM chat_logs WHERE intent_code = 'fallback' ORDER BY created_at DESC;
 ```
+
+## Automatic eligibility test
+
+`npm run test:eligibility` (also part of `npm test`) runs the 30 test students in `test/eligibility-cases.json` through the Smart Eligibility Checker
+and compares each result with the expected answer, which was worked out by hand from UTAR's official
+Minimum Entry Requirements. MySQL must be running (the website does not need to be).
+
+- The console shows PASS / FAIL for each student and the total, e.g. `30 / 30 passed (100.0%)`.
+- A results table for the report is saved to `test/results/eligibility-test-results.md` (not uploaded to GitHub).
+- To add a test student, copy one entry in `eligibility-cases.json` and change the input and the expected result.

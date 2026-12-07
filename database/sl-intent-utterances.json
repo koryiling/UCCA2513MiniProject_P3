@@ -1,0 +1,99 @@
+{
+  "_about": "Labelled training questions for the Campus Facilities & Student Life intent classifier (server/intent-classifier.js). Written by the module author to imitate prospective students (English, Malay, Chinese); replace or extend them with real questions from chat_logs and the UAT. 'other' holds questions that belong to the other modules or to small talk.",
+  "sl_tour": [
+    "show me the campus", "can I see a virtual tour of UTAR Kampar", "is there a 360 tour of the campus", "what does the campus look like",
+    "do you have photos of the library", "pictures of the hostel rooms", "I can't visit in person, can I view the campus online",
+    "virtual campus tour link please", "show me photos of the sports complex", "how does the Sungai Long campus look", "any campus pictures",
+    "online tour of the faculty buildings", "I live overseas and want to see the campus first", "can I see inside the gym",
+    "where can I find a video tour", "campus walkthrough", "photos of the networking lab", "let me see the reading corner",
+    "tour of Kampar campus", "is there a panorama view of the campus", "view the campus from home", "I want to look around the university online",
+    "show pictures of the facilities", "what do the lecture halls look like", "how big is the Kampar campus, can I see it",
+    "can you send me the campus tour", "lawatan maya kampus", "tunjukkan gambar kampus", "boleh saya lihat kampus secara dalam talian",
+    "校园虚拟导览", "可以看看校园照片吗", "我想在网上参观校园"
+  ],
+  "sl_facility": [
+    "what facilities does the library have", "library opening hours", "is there a gym on campus", "how much does the gym cost",
+    "does UTAR have a swimming pool", "what labs are available for IT students", "is there a computer lab", "where can I play badminton",
+    "sports facilities at Kampar", "can I book a badminton court", "does the library have wifi", "how many seats in the reading corner",
+    "is the reading corner open at night", "what equipment is in the networking lab", "gym season pass price", "can students use the sports complex",
+    "is there a basketball court", "where do I study late at night", "what software does the Cisco lab have", "is there a dance room",
+    "is the gym open on weekends", "facilities for sports and recreation", "what can I do in the library", "is there a place to work out",
+    "ladies session at the gym", "perpustakaan buka pukul berapa", "adakah gimnasium di kampus", "kemudahan sukan di Kampar",
+    "图书馆几点开", "校园有健身房吗", "有什么运动设施", "实验室有什么设备"
+  ],
+  "sl_hostel": [
+    "single room hostel below RM400", "cheapest hostel near Kampar campus", "hostel within 2 km", "double room under 800",
+    "which hostels have a shuttle bus", "rent for a room near UTAR", "affordable room near campus", "hostels near Sungai Long",
+    "I need a room under RM300", "is there a hostel with a swimming pool", "how far is Westlake from campus", "rent at Danish House",
+    "list hostels near UTAR", "off campus housing prices", "any cheap rooms close to campus", "room for rent near UTAR Kampar",
+    "hostel with wifi and aircon", "what about double rooms", "below RM500 please", "closest hostel to campus", "how much is MH Unilodge",
+    "Meadow Park rent", "single room price Westlake Villa", "show me hostels under RM350 within 3 km", "I want to share a room, how much",
+    "hostel for 2 people", "asrama murah berhampiran kampus", "bilik bujang bawah RM400", "sewa bilik dekat UTAR",
+    "金宝附近便宜的宿舍", "单人房 400 令吉以下", "离校园最近的宿舍", "双人房多少钱"
+  ],
+  "sl_clubs": [
+    "what clubs are there", "list of student societies", "is there a dance club", "upcoming events on campus",
+    "what events are happening this month", "is there a photography society", "clubs at Kampar campus", "when is the recruitment drive",
+    "how do I join a club", "what societies can I join", "any events for new students", "is there a music club", "campus activities",
+    "is there an e-sports club", "what martial arts clubs are there", "orientation activities", "extracurricular activities at UTAR",
+    "when is the next sports carnival", "is there a volunteer society", "events this weekend", "what did UTAR organise recently",
+    "list the clubs at Sungai Long", "is there a Toastmasters club", "student activities", "co-curricular activities",
+    "apakah kelab yang ada", "acara akan datang di kampus", "senarai persatuan pelajar", "有哪些社团", "最近有什么校园活动", "有摄影学会吗"
+  ],
+  "sl_intl": [
+    "I'm an international student, what support is there", "how do I get a student visa", "what is EMGS", "how long does the eVAL take",
+    "airport pickup", "do I need a single entry visa", "where do I meet UTAR staff at KLIA", "medical screening for international students",
+    "can international students work part time", "how to renew student pass", "scholarship for international students", "buddy programme",
+    "when should I arrive in Malaysia", "can I travel after I arrive", "visa application process", "what documents do I bring when I arrive",
+    "international student insurance", "English classes for foreign students", "change course as an international student",
+    "I'm from China, how do I apply", "I am from Indonesia, what visa do I need", "help for overseas students", "my student pass is expiring",
+    "cultural events for international students", "who is DISS", "pelajar antarabangsa visa", "pengambilan lapangan terbang",
+    "pas pelajar pembaharuan", "国际学生签证", "国际学生接机", "学生准证怎么续签", "国际学生可以打工吗"
+  ],
+  "sl_faq_accommodation": [
+    "where can I stay as a new student", "how do I find accommodation", "is there on-campus housing", "cost of living in Kampar",
+    "monthly living expenses", "what deposit do landlords ask", "is UTAR responsible if my landlord cheats me", "tenancy agreement problems",
+    "free accommodation for poor students", "how to find a roommate", "DSA accommodation list", "landlord wants to advertise a room",
+    "how much should I budget for rent and food", "what is included in the hostel rent", "do hostels include utilities",
+    "I am a landlord", "where do most students live", "is accommodation guaranteed", "help me find a place to live",
+    "can I stay in a UTAR hostel", "how do I rent a house near Sungai Long", "admin fee for hostel", "will I get my deposit back",
+    "is there housing for needy students", "penginapan untuk pelajar baharu", "kos sara hidup di Kampar", "deposit rumah sewa",
+    "新生在哪里住", "金宝生活费多少", "房东押金"
+  ],
+  "sl_faq_safety": [
+    "emergency number on campus", "who do I call in an emergency", "campus security contact", "police number Kampar", "I lost my phone",
+    "lost and found", "how to report a scam", "someone is selling things on campus", "is the campus safe at night",
+    "can I stay on campus after midnight", "someone fainted what should I do", "first aid on campus", "bike rules on campus",
+    "where can I park my e-bike", "haze precautions", "there is a fire on campus", "my house was broken into", "how to keep my things safe",
+    "road safety near campus", "DSS hotline", "a stranger is following me", "suspicious person near the library", "my car was stolen",
+    "I got injured during sports", "safety tips for students", "nombor kecemasan kampus", "saya kehilangan dompet",
+    "keselamatan kampus waktu malam", "校园紧急电话", "我的手机不见了", "怎么举报诈骗"
+  ],
+  "sl_faq_services": [
+    "is counselling free", "how do I book a counsellor", "I feel stressed, who can I talk to", "student insurance",
+    "how to claim insurance after an accident", "is there a hospital nearby", "campus bus schedule", "bus fare", "monthly bus pass",
+    "where can I eat on campus", "is there vegetarian food on campus", "can I rent a bicycle", "disability support", "wheelchair access",
+    "how to join the university sports team", "KTM student discount form", "how to contact DSA", "how do I start a new club",
+    "club funding", "how to advertise our event", "leadership award", "verify my documents", "gym dress code", "where is the sickbay",
+    "peer mentoring", "kaunseling percuma", "jadual bas kampus", "kafeteria di kampus", "辅导免费吗", "校车时间表", "食堂在哪里"
+  ],
+  "sl_recommend": [
+    "recommend a club for me", "I like photography, which club should I join", "I love badminton", "suggest clubs based on my interests",
+    "I enjoy singing and dancing", "I'm into gaming", "which club suits me", "I like volunteering and helping people",
+    "my hobbies are cooking and travelling", "I am interested in martial arts", "find me a club", "I like art and drawing",
+    "what club for someone who likes music", "I want to make friends, which club", "I enjoy hiking and the outdoors",
+    "I like board games and chess", "I like films and acting", "I'm interested in culture and food", "take the interest quiz",
+    "match me with a club", "I enjoy public speaking", "I like yoga", "I want to learn self defence", "help me choose a club",
+    "saya suka fotografi", "cadangkan kelab untuk saya", "minat saya ialah muzik", "我喜欢摄影", "推荐适合我的社团", "我喜欢打羽毛球"
+  ],
+  "other": [
+    "how much is the tuition fee for computer science", "what are the entry requirements for software engineering", "can I apply with SPM results",
+    "when is the next intake", "scholarship for STPM 3As", "how to apply online", "what documents do I need to apply",
+    "check my application status", "what programmes does FICT offer", "is there a foundation programme", "hello", "hi there", "thank you",
+    "who are you", "what is the duration of the accounting degree", "can I pay fees in instalments", "what is the CGPA requirement",
+    "do you accept UEC", "how many credit hours", "PTPTN loan", "difference between computer science and IT", "deadline for application",
+    "where is the admission office", "can I transfer credits", "career prospects for engineering", "what is the minimum English requirement",
+    "MUET requirement", "how much is the application fee", "good morning", "bye", "yuran pengajian", "syarat kemasukan",
+    "bila ambilan seterusnya", "学费多少", "入学条件是什么", "怎么申请", "奖学金有哪些", "谢谢", "你好", "申请截止日期"
+  ]
+}
